@@ -5,6 +5,7 @@ rs3 package
 .. toctree::
    :maxdepth: 2
 
+   rs3.entities
    rs3.loadings
    rs3.mesh
    rs3.projectSettings

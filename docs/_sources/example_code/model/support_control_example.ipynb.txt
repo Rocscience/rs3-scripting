@@ -5,10 +5,10 @@
    "id": "4997d777",
    "metadata": {
     "papermill": {
-     "duration": 0.003926,
-     "end_time": "2026-03-13T21:02:26.380249",
+     "duration": 0.032223,
+     "end_time": "2026-11-09T19:56:32.704120",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.376323",
+     "start_time": "2026-11-09T19:56:32.671897",
      "status": "completed"
     },
     "tags": []
@@ -23,10 +23,10 @@
    "id": "652c41de",
    "metadata": {
     "papermill": {
-     "duration": 0.004985,
-     "end_time": "2026-03-13T21:02:26.390747",
+     "duration": 0.023589,
+     "end_time": "2026-11-09T19:56:32.749180",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.385762",
+     "start_time": "2026-11-09T19:56:32.725591",
      "status": "completed"
     },
     "tags": []
@@ -41,16 +41,16 @@
    "id": "f3288b4a",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:02:26.406906Z",
-     "iopub.status.busy": "2026-03-13T21:02:26.406475Z",
-     "iopub.status.idle": "2026-03-13T21:02:26.672606Z",
-     "shell.execute_reply": "2026-03-13T21:02:26.671135Z"
+     "iopub.execute_input": "2026-11-09T19:56:32.801663Z",
+     "iopub.status.busy": "2026-11-09T19:56:32.800382Z",
+     "iopub.status.idle": "2026-11-09T19:56:33.517049Z",
+     "shell.execute_reply": "2026-11-09T19:56:33.514193Z"
     },
     "papermill": {
-     "duration": 0.27699,
-     "end_time": "2026-03-13T21:02:26.674005",
+     "duration": 0.749589,
+     "end_time": "2026-11-09T19:56:33.519550",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.397015",
+     "start_time": "2026-11-09T19:56:32.769961",
      "status": "completed"
     },
     "tags": []
@@ -69,10 +69,10 @@
    "id": "bdd2f737",
    "metadata": {
     "papermill": {
-     "duration": 0.005751,
-     "end_time": "2026-03-13T21:02:26.685884",
+     "duration": 0.027777,
+     "end_time": "2026-11-09T19:56:33.563858",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.680133",
+     "start_time": "2026-11-09T19:56:33.536081",
      "status": "completed"
     },
     "tags": []
@@ -87,16 +87,16 @@
    "id": "5fceeae1",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:02:26.698810Z",
-     "iopub.status.busy": "2026-03-13T21:02:26.698347Z",
-     "iopub.status.idle": "2026-03-13T21:02:26.703702Z",
-     "shell.execute_reply": "2026-03-13T21:02:26.702301Z"
+     "iopub.execute_input": "2026-11-09T19:56:33.613123Z",
+     "iopub.status.busy": "2026-11-09T19:56:33.612025Z",
+     "iopub.status.idle": "2026-11-09T19:56:33.620798Z",
+     "shell.execute_reply": "2026-11-09T19:56:33.618596Z"
     },
     "papermill": {
-     "duration": 0.014302,
-     "end_time": "2026-03-13T21:02:26.704816",
+     "duration": 0.035092,
+     "end_time": "2026-11-09T19:56:33.622843",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.690514",
+     "start_time": "2026-11-09T19:56:33.587751",
      "status": "completed"
     },
     "tags": []
@@ -111,10 +111,10 @@
    "id": "561e8648",
    "metadata": {
     "papermill": {
-     "duration": 0.006719,
-     "end_time": "2026-03-13T21:02:26.715599",
+     "duration": 0.028062,
+     "end_time": "2026-11-09T19:56:33.680001",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.708880",
+     "start_time": "2026-11-09T19:56:33.651939",
      "status": "completed"
     },
     "tags": []
@@ -129,16 +129,16 @@
    "id": "e1cd52e0",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:02:26.727503Z",
-     "iopub.status.busy": "2026-03-13T21:02:26.727128Z",
-     "iopub.status.idle": "2026-03-13T21:02:55.921899Z",
-     "shell.execute_reply": "2026-03-13T21:02:55.920259Z"
+     "iopub.execute_input": "2026-11-09T19:56:33.735455Z",
+     "iopub.status.busy": "2026-11-09T19:56:33.734161Z",
+     "iopub.status.idle": "2026-11-09T19:57:43.448278Z",
+     "shell.execute_reply": "2026-11-09T19:57:43.444845Z"
     },
     "papermill": {
-     "duration": 29.202543,
-     "end_time": "2026-03-13T21:02:55.923241",
+     "duration": 69.747194,
+     "end_time": "2026-11-09T19:57:43.451027",
      "exception": false,
-     "start_time": "2026-03-13T21:02:26.720698",
+     "start_time": "2026-11-09T19:56:33.703833",
      "status": "completed"
     },
     "tags": []
@@ -148,7 +148,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "2026-09-16 16:49:04,158 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60111...\n"
+      "2026-11-09 14:56:33,751 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60111...\n"
      ]
     }
    ],
@@ -162,10 +162,10 @@
    "id": "6ed62e23",
    "metadata": {
     "papermill": {
-     "duration": 0.00466,
-     "end_time": "2026-03-13T21:02:55.933188",
+     "duration": 0.04386,
+     "end_time": "2026-11-09T19:57:43.524168",
      "exception": false,
-     "start_time": "2026-03-13T21:02:55.928528",
+     "start_time": "2026-11-09T19:57:43.480308",
      "status": "completed"
     },
     "tags": []
@@ -180,16 +180,16 @@
    "id": "b54d76b1",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:02:55.943868Z",
-     "iopub.status.busy": "2026-03-13T21:02:55.943535Z",
-     "iopub.status.idle": "2026-03-13T21:02:55.950211Z",
-     "shell.execute_reply": "2026-03-13T21:02:55.949180Z"
+     "iopub.execute_input": "2026-11-09T19:57:43.595589Z",
+     "iopub.status.busy": "2026-11-09T19:57:43.594172Z",
+     "iopub.status.idle": "2026-11-09T19:57:43.613555Z",
+     "shell.execute_reply": "2026-11-09T19:57:43.610490Z"
     },
     "papermill": {
-     "duration": 0.013492,
-     "end_time": "2026-03-13T21:02:55.951378",
+     "duration": 0.056243,
+     "end_time": "2026-11-09T19:57:43.616286",
      "exception": false,
-     "start_time": "2026-03-13T21:02:55.937886",
+     "start_time": "2026-11-09T19:57:43.560043",
      "status": "completed"
     },
     "tags": []
@@ -204,10 +204,10 @@
    "id": "558842a6",
    "metadata": {
     "papermill": {
-     "duration": 0.005041,
-     "end_time": "2026-03-13T21:02:55.961225",
+     "duration": 0.032206,
+     "end_time": "2026-11-09T19:57:43.672142",
      "exception": false,
-     "start_time": "2026-03-13T21:02:55.956184",
+     "start_time": "2026-11-09T19:57:43.639936",
      "status": "completed"
     },
     "tags": []
@@ -222,16 +222,16 @@
    "id": "8e5cba89",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:02:55.973062Z",
-     "iopub.status.busy": "2026-03-13T21:02:55.972507Z",
-     "iopub.status.idle": "2026-03-13T21:02:56.000135Z",
-     "shell.execute_reply": "2026-03-13T21:02:55.998961Z"
+     "iopub.execute_input": "2026-11-09T19:57:43.735307Z",
+     "iopub.status.busy": "2026-11-09T19:57:43.734318Z",
+     "iopub.status.idle": "2026-11-09T19:57:43.807588Z",
+     "shell.execute_reply": "2026-11-09T19:57:43.802738Z"
     },
     "papermill": {
-     "duration": 0.035138,
-     "end_time": "2026-03-13T21:02:56.001239",
+     "duration": 0.11093,
+     "end_time": "2026-11-09T19:57:43.811346",
      "exception": false,
-     "start_time": "2026-03-13T21:02:55.966101",
+     "start_time": "2026-11-09T19:57:43.700416",
      "status": "completed"
     },
     "tags": []
@@ -248,10 +248,10 @@
    "id": "b6e405e2",
    "metadata": {
     "papermill": {
-     "duration": 0.004569,
-     "end_time": "2026-03-13T21:02:56.010779",
+     "duration": 0.038564,
+     "end_time": "2026-11-09T19:57:43.888823",
      "exception": false,
-     "start_time": "2026-03-13T21:02:56.006210",
+     "start_time": "2026-11-09T19:57:43.850259",
      "status": "completed"
     },
     "tags": []
@@ -266,16 +266,16 @@
    "id": "12597746",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:02:56.023676Z",
-     "iopub.status.busy": "2026-03-13T21:02:56.023278Z",
-     "iopub.status.idle": "2026-03-13T21:03:09.299437Z",
-     "shell.execute_reply": "2026-03-13T21:03:09.297394Z"
+     "iopub.execute_input": "2026-11-09T19:57:43.967356Z",
+     "iopub.status.busy": "2026-11-09T19:57:43.965941Z",
+     "iopub.status.idle": "2026-11-09T19:58:00.536212Z",
+     "shell.execute_reply": "2026-11-09T19:58:00.533176Z"
     },
     "papermill": {
-     "duration": 13.285805,
-     "end_time": "2026-03-13T21:03:09.301945",
+     "duration": 16.610593,
+     "end_time": "2026-11-09T19:58:00.538673",
      "exception": false,
-     "start_time": "2026-03-13T21:02:56.016140",
+     "start_time": "2026-11-09T19:57:43.928080",
      "status": "completed"
     },
     "tags": []
@@ -290,10 +290,10 @@
    "id": "1915e04e",
    "metadata": {
     "papermill": {
-     "duration": 0.007108,
-     "end_time": "2026-03-13T21:03:09.315943",
+     "duration": 0.017432,
+     "end_time": "2026-11-09T19:58:00.571423",
      "exception": false,
-     "start_time": "2026-03-13T21:03:09.308835",
+     "start_time": "2026-11-09T19:58:00.553991",
      "status": "completed"
     },
     "tags": []
@@ -305,7 +305,16 @@
   {
    "cell_type": "markdown",
    "id": "a19a5259",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018252,
+     "end_time": "2026-11-09T19:58:00.607429",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:00.589177",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 1.1 Select Beam Entity"
    ]
@@ -313,7 +322,16 @@
   {
    "cell_type": "markdown",
    "id": "3c03aa7a",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018912,
+     "end_time": "2026-11-09T19:58:00.644145",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:00.625233",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Select beams in the model by defining a region and by name."
    ]
@@ -322,7 +340,22 @@
    "cell_type": "code",
    "execution_count": 7,
    "id": "72b690d9",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:00.690956Z",
+     "iopub.status.busy": "2026-11-09T19:58:00.690319Z",
+     "iopub.status.idle": "2026-11-09T19:58:02.728354Z",
+     "shell.execute_reply": "2026-11-09T19:58:02.724506Z"
+    },
+    "papermill": {
+     "duration": 2.064817,
+     "end_time": "2026-11-09T19:58:02.730687",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:00.665870",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "cylinderRegion = Cylinder(Point(10, -1, -10), Point(10, 1, -10), 2)\n",
@@ -333,7 +366,16 @@
   {
    "cell_type": "markdown",
    "id": "c69099f4",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.021715,
+     "end_time": "2026-11-09T19:58:02.769596",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:02.747881",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 1.2 Rename Beam Entity"
    ]
@@ -341,7 +383,16 @@
   {
    "cell_type": "markdown",
    "id": "e2155076",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020884,
+     "end_time": "2026-11-09T19:58:02.813134",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:02.792250",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Rename both beams."
    ]
@@ -350,7 +401,22 @@
    "cell_type": "code",
    "execution_count": 8,
    "id": "f14a7207",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:02.855618Z",
+     "iopub.status.busy": "2026-11-09T19:58:02.855048Z",
+     "iopub.status.idle": "2026-11-09T19:58:03.013592Z",
+     "shell.execute_reply": "2026-11-09T19:58:03.011705Z"
+    },
+    "papermill": {
+     "duration": 0.181004,
+     "end_time": "2026-11-09T19:58:03.015777",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:02.834773",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "beam_0.setName(\"Beam at Y=0\")\n",
@@ -360,7 +426,16 @@
   {
    "cell_type": "markdown",
    "id": "8eb7617d",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018986,
+     "end_time": "2026-11-09T19:58:03.051727",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:03.032741",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 1.3 Set Beam Property to Beam Entity"
    ]
@@ -368,7 +443,16 @@
   {
    "cell_type": "markdown",
    "id": "987d19c2",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018503,
+     "end_time": "2026-11-09T19:58:03.097836",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:03.079333",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a new beam."
    ]
@@ -377,7 +461,22 @@
    "cell_type": "code",
    "execution_count": 9,
    "id": "f09241c8",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:03.137345Z",
+     "iopub.status.busy": "2026-11-09T19:58:03.136592Z",
+     "iopub.status.idle": "2026-11-09T19:58:03.800368Z",
+     "shell.execute_reply": "2026-11-09T19:58:03.798694Z"
+    },
+    "papermill": {
+     "duration": 0.685943,
+     "end_time": "2026-11-09T19:58:03.802313",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:03.116370",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "newBeamName = \"New Beam\"\n",
@@ -388,7 +487,16 @@
   {
    "cell_type": "markdown",
    "id": "9e64dd44",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.017829,
+     "end_time": "2026-11-09T19:58:03.837385",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:03.819556",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set beam properties of \"Beam at Y=0\" to the new beam property."
    ]
@@ -399,16 +507,16 @@
    "id": "8bcadf0e",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:03:09.333642Z",
-     "iopub.status.busy": "2026-03-13T21:03:09.333113Z",
-     "iopub.status.idle": "2026-03-13T21:03:09.340537Z",
-     "shell.execute_reply": "2026-03-13T21:03:09.338020Z"
+     "iopub.execute_input": "2026-11-09T19:58:03.883456Z",
+     "iopub.status.busy": "2026-11-09T19:58:03.882885Z",
+     "iopub.status.idle": "2026-11-09T19:58:04.121114Z",
+     "shell.execute_reply": "2026-11-09T19:58:04.117113Z"
     },
     "papermill": {
-     "duration": 0.019726,
-     "end_time": "2026-03-13T21:03:09.342594",
+     "duration": 0.265139,
+     "end_time": "2026-11-09T19:58:04.123937",
      "exception": false,
-     "start_time": "2026-03-13T21:03:09.322868",
+     "start_time": "2026-11-09T19:58:03.858798",
      "status": "completed"
     },
     "tags": []
@@ -421,7 +529,16 @@
   {
    "cell_type": "markdown",
    "id": "e3630195",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.037923,
+     "end_time": "2026-11-09T19:58:04.187182",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:04.149259",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 1.4 Set Beam Entity's Installation Stage and Removal Stage"
    ]
@@ -429,7 +546,16 @@
   {
    "cell_type": "markdown",
    "id": "927571b3",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.014221,
+     "end_time": "2026-11-09T19:58:04.228650",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:04.214429",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Currently, both beams are installed at stage 1. Install the beam at stage 2 and remove at stage 4. Beams can be installed or removed by stage number or by stage name."
    ]
@@ -438,7 +564,22 @@
    "cell_type": "code",
    "execution_count": 11,
    "id": "1c375490",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:04.263621Z",
+     "iopub.status.busy": "2026-11-09T19:58:04.262840Z",
+     "iopub.status.idle": "2026-11-09T19:58:04.777770Z",
+     "shell.execute_reply": "2026-11-09T19:58:04.774416Z"
+    },
+    "papermill": {
+     "duration": 0.537787,
+     "end_time": "2026-11-09T19:58:04.781967",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:04.244180",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "# install by stage number\n",
@@ -455,7 +596,16 @@
   {
    "cell_type": "markdown",
    "id": "11d8453a",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.032424,
+     "end_time": "2026-11-09T19:58:04.835210",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:04.802786",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 1.5 Set the Grouping of Beam Entities"
    ]
@@ -463,7 +613,16 @@
   {
    "cell_type": "markdown",
    "id": "7d5114ea",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.019254,
+     "end_time": "2026-11-09T19:58:04.872763",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:04.853509",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a group called \"Beam Installation Group\""
    ]
@@ -472,7 +631,22 @@
    "cell_type": "code",
    "execution_count": 12,
    "id": "d0e17a90",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:04.913302Z",
+     "iopub.status.busy": "2026-11-09T19:58:04.912737Z",
+     "iopub.status.idle": "2026-11-09T19:58:04.988032Z",
+     "shell.execute_reply": "2026-11-09T19:58:04.986075Z"
+    },
+    "papermill": {
+     "duration": 0.099857,
+     "end_time": "2026-11-09T19:58:04.991768",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:04.891911",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "beamInstallationGroup = model.getAllGroups()[0]\n",
@@ -483,7 +657,16 @@
   {
    "cell_type": "markdown",
    "id": "46eb05a4",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.021111,
+     "end_time": "2026-11-09T19:58:05.035050",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.013939",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set both beams to this group at stage 2."
    ]
@@ -492,7 +675,22 @@
    "cell_type": "code",
    "execution_count": 13,
    "id": "83678d2a",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:05.077604Z",
+     "iopub.status.busy": "2026-11-09T19:58:05.076682Z",
+     "iopub.status.idle": "2026-11-09T19:58:05.131543Z",
+     "shell.execute_reply": "2026-11-09T19:58:05.128464Z"
+    },
+    "papermill": {
+     "duration": 0.081704,
+     "end_time": "2026-11-09T19:58:05.134677",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.052973",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "beam_0.setGrouping(2, beamInstallationGroupName)\n",
@@ -502,7 +700,16 @@
   {
    "cell_type": "markdown",
    "id": "e57b923d",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.021938,
+     "end_time": "2026-11-09T19:58:05.180335",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.158397",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "## 2. Bolt Control"
    ]
@@ -510,7 +717,16 @@
   {
    "cell_type": "markdown",
    "id": "4d069318",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020399,
+     "end_time": "2026-11-09T19:58:05.218507",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.198108",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 2.1 Select Bolt Entity"
    ]
@@ -518,7 +734,16 @@
   {
    "cell_type": "markdown",
    "id": "fd38830e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.019196,
+     "end_time": "2026-11-09T19:58:05.261772",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.242576",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Select bolts in the model by the same region for selecting the beams and include intersecting entities. All bolts in a bolt entity pattern will be selected together and the properties will be updated together."
    ]
@@ -527,7 +752,22 @@
    "cell_type": "code",
    "execution_count": 14,
    "id": "3b3b2155",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:05.296670Z",
+     "iopub.status.busy": "2026-11-09T19:58:05.296181Z",
+     "iopub.status.idle": "2026-11-09T19:58:05.311176Z",
+     "shell.execute_reply": "2026-11-09T19:58:05.308968Z"
+    },
+    "papermill": {
+     "duration": 0.033656,
+     "end_time": "2026-11-09T19:58:05.313340",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.279684",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "bolts = model.Selection.getSupportEntities(SupportTypes.BOLT, cylinderRegion)\n",
@@ -538,7 +778,16 @@
   {
    "cell_type": "markdown",
    "id": "0430c514",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.017339,
+     "end_time": "2026-11-09T19:58:05.347525",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.330186",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 2.2 Rename Bolt Entity"
    ]
@@ -546,7 +795,16 @@
   {
    "cell_type": "markdown",
    "id": "aa1dce3a",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018802,
+     "end_time": "2026-11-09T19:58:05.390932",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.372130",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Rename both beams."
    ]
@@ -555,7 +813,22 @@
    "cell_type": "code",
    "execution_count": 15,
    "id": "d31d0649",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:05.430187Z",
+     "iopub.status.busy": "2026-11-09T19:58:05.429685Z",
+     "iopub.status.idle": "2026-11-09T19:58:05.450468Z",
+     "shell.execute_reply": "2026-11-09T19:58:05.448506Z"
+    },
+    "papermill": {
+     "duration": 0.043446,
+     "end_time": "2026-11-09T19:58:05.454378",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.410932",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "boltPattern1.setName(\"Tunnel Bolt Pattern 1\")\n",
@@ -565,7 +838,16 @@
   {
    "cell_type": "markdown",
    "id": "87ab2236",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020034,
+     "end_time": "2026-11-09T19:58:05.496562",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.476528",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 2.3 Set Bolt Property to Bolt Entity"
    ]
@@ -573,7 +855,16 @@
   {
    "cell_type": "markdown",
    "id": "7802fa0e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.016924,
+     "end_time": "2026-11-09T19:58:05.532534",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.515610",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a new bolt property."
    ]
@@ -582,7 +873,22 @@
    "cell_type": "code",
    "execution_count": 16,
    "id": "9374c18b",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:05.566794Z",
+     "iopub.status.busy": "2026-11-09T19:58:05.566185Z",
+     "iopub.status.idle": "2026-11-09T19:58:05.655604Z",
+     "shell.execute_reply": "2026-11-09T19:58:05.651372Z"
+    },
+    "papermill": {
+     "duration": 0.109826,
+     "end_time": "2026-11-09T19:58:05.657777",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.547951",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "newBoltName = \"New Bolt\"\n",
@@ -593,7 +899,16 @@
   {
    "cell_type": "markdown",
    "id": "636f6c5e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020794,
+     "end_time": "2026-11-09T19:58:05.695735",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.674941",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set both bolts with the new bolt property."
    ]
@@ -602,7 +917,22 @@
    "cell_type": "code",
    "execution_count": 17,
    "id": "6bc3096b",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:05.729395Z",
+     "iopub.status.busy": "2026-11-09T19:58:05.728949Z",
+     "iopub.status.idle": "2026-11-09T19:58:05.958155Z",
+     "shell.execute_reply": "2026-11-09T19:58:05.955982Z"
+    },
+    "papermill": {
+     "duration": 0.250583,
+     "end_time": "2026-11-09T19:58:05.962769",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.712186",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "boltPattern1.setProperty(newBoltProperty)\n",
@@ -612,7 +942,16 @@
   {
    "cell_type": "markdown",
    "id": "8cf4466f",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020437,
+     "end_time": "2026-11-09T19:58:06.003384",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:05.982947",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 2.4 Set Bolt Entity's Installation Stage and Removal Stage"
    ]
@@ -620,7 +959,16 @@
   {
    "cell_type": "markdown",
    "id": "0f251cbf",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.016621,
+     "end_time": "2026-11-09T19:58:06.037013",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.020392",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Currently, both bolts are installed at stage 1. Install the bolts at stage 4. Bolts can be installed by stage number or by stage name."
    ]
@@ -629,7 +977,22 @@
    "cell_type": "code",
    "execution_count": 18,
    "id": "be0e36ef",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:06.068726Z",
+     "iopub.status.busy": "2026-11-09T19:58:06.067675Z",
+     "iopub.status.idle": "2026-11-09T19:58:06.280089Z",
+     "shell.execute_reply": "2026-11-09T19:58:06.276642Z"
+    },
+    "papermill": {
+     "duration": 0.232058,
+     "end_time": "2026-11-09T19:58:06.282739",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.050681",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "# install by stage number\n",
@@ -642,7 +1005,16 @@
   {
    "cell_type": "markdown",
    "id": "c7c77bb2",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.019921,
+     "end_time": "2026-11-09T19:58:06.323649",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.303728",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 2.5 Set the Grouping of Bolt Entities"
    ]
@@ -650,7 +1022,16 @@
   {
    "cell_type": "markdown",
    "id": "7382722a",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020801,
+     "end_time": "2026-11-09T19:58:06.368170",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.347369",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a group called \"Bolt Installation Group\"."
    ]
@@ -659,7 +1040,22 @@
    "cell_type": "code",
    "execution_count": 19,
    "id": "a0258545",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:06.406912Z",
+     "iopub.status.busy": "2026-11-09T19:58:06.406169Z",
+     "iopub.status.idle": "2026-11-09T19:58:06.426882Z",
+     "shell.execute_reply": "2026-11-09T19:58:06.424009Z"
+    },
+    "papermill": {
+     "duration": 0.042586,
+     "end_time": "2026-11-09T19:58:06.429051",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.386465",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "boltInstallationGroup = model.getAllGroups()[1]\n",
@@ -670,7 +1066,16 @@
   {
    "cell_type": "markdown",
    "id": "09558b08",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.016118,
+     "end_time": "2026-11-09T19:58:06.463887",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.447769",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set both bolts to this group at stage 4."
    ]
@@ -679,7 +1084,22 @@
    "cell_type": "code",
    "execution_count": 20,
    "id": "cfe3d969",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:06.514934Z",
+     "iopub.status.busy": "2026-11-09T19:58:06.514342Z",
+     "iopub.status.idle": "2026-11-09T19:58:06.547097Z",
+     "shell.execute_reply": "2026-11-09T19:58:06.544304Z"
+    },
+    "papermill": {
+     "duration": 0.058065,
+     "end_time": "2026-11-09T19:58:06.549522",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.491457",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "boltPattern1.setGrouping(4, boltInstallationGroupName)\n",
@@ -689,7 +1109,16 @@
   {
    "cell_type": "markdown",
    "id": "af54fe5f",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.01886,
+     "end_time": "2026-11-09T19:58:06.587073",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.568213",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "## 3. Joint Control"
    ]
@@ -697,7 +1126,16 @@
   {
    "cell_type": "markdown",
    "id": "1347b914",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.015566,
+     "end_time": "2026-11-09T19:58:06.625859",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.610293",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 3.1 Select Joint Entity"
    ]
@@ -705,7 +1143,16 @@
   {
    "cell_type": "markdown",
    "id": "abb1c722",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.017791,
+     "end_time": "2026-11-09T19:58:06.659420",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.641629",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "There is only one joint in the model, so index 0 will select the only joint."
    ]
@@ -714,7 +1161,22 @@
    "cell_type": "code",
    "execution_count": 21,
    "id": "2c1040dd",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:06.691965Z",
+     "iopub.status.busy": "2026-11-09T19:58:06.691257Z",
+     "iopub.status.idle": "2026-11-09T19:58:06.712892Z",
+     "shell.execute_reply": "2026-11-09T19:58:06.711018Z"
+    },
+    "papermill": {
+     "duration": 0.040427,
+     "end_time": "2026-11-09T19:58:06.714710",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.674283",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "joint = model.Entity.getAllSupportEntities(SupportTypes.JOINT)[0]"
@@ -723,7 +1185,16 @@
   {
    "cell_type": "markdown",
    "id": "edd9c8e6",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.016679,
+     "end_time": "2026-11-09T19:58:06.749056",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.732377",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 3.2 Rename Joint Entity"
    ]
@@ -731,7 +1202,16 @@
   {
    "cell_type": "markdown",
    "id": "ff06ae86",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.013816,
+     "end_time": "2026-11-09T19:58:06.776482",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.762666",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Rename the joint surface."
    ]
@@ -740,7 +1220,22 @@
    "cell_type": "code",
    "execution_count": 22,
    "id": "9669173d",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:06.810046Z",
+     "iopub.status.busy": "2026-11-09T19:58:06.809364Z",
+     "iopub.status.idle": "2026-11-09T19:58:06.827823Z",
+     "shell.execute_reply": "2026-11-09T19:58:06.824470Z"
+    },
+    "papermill": {
+     "duration": 0.039964,
+     "end_time": "2026-11-09T19:58:06.831052",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.791088",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "joint.setName(\"Joint Surface\")"
@@ -749,7 +1244,16 @@
   {
    "cell_type": "markdown",
    "id": "e33d3189",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.02021,
+     "end_time": "2026-11-09T19:58:06.867597",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.847387",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 3.3 Set Joint Property to Joint Entity"
    ]
@@ -757,7 +1261,16 @@
   {
    "cell_type": "markdown",
    "id": "ccb5a0ba",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.017274,
+     "end_time": "2026-11-09T19:58:06.912902",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.895628",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Get the joint 2 property."
    ]
@@ -766,7 +1279,22 @@
    "cell_type": "code",
    "execution_count": 23,
    "id": "7c293d9a",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:06.948972Z",
+     "iopub.status.busy": "2026-11-09T19:58:06.948304Z",
+     "iopub.status.idle": "2026-11-09T19:58:06.972716Z",
+     "shell.execute_reply": "2026-11-09T19:58:06.969082Z"
+    },
+    "papermill": {
+     "duration": 0.04509,
+     "end_time": "2026-11-09T19:58:06.975259",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.930169",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "joint2Property = model.getAllJointProperties()[1]"
@@ -775,7 +1303,16 @@
   {
    "cell_type": "markdown",
    "id": "5d6b8d35",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.014296,
+     "end_time": "2026-11-09T19:58:07.004358",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:06.990062",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set the joint entity with joint 2 property."
    ]
@@ -784,7 +1321,22 @@
    "cell_type": "code",
    "execution_count": 24,
    "id": "825e66bb",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:07.044502Z",
+     "iopub.status.busy": "2026-11-09T19:58:07.043798Z",
+     "iopub.status.idle": "2026-11-09T19:58:07.140773Z",
+     "shell.execute_reply": "2026-11-09T19:58:07.137121Z"
+    },
+    "papermill": {
+     "duration": 0.120018,
+     "end_time": "2026-11-09T19:58:07.143544",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.023526",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "joint.setProperty(joint2Property)"
@@ -793,7 +1345,16 @@
   {
    "cell_type": "markdown",
    "id": "d252ee08",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.027512,
+     "end_time": "2026-11-09T19:58:07.192579",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.165067",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 3.4 Set Joint Entity's Installation Stage and Removal Stage"
    ]
@@ -801,7 +1362,16 @@
   {
    "cell_type": "markdown",
    "id": "6ded3f21",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018956,
+     "end_time": "2026-11-09T19:58:07.229282",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.210326",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Currently, joint is installed at stage 5. Now, install joint from stage 1."
    ]
@@ -810,7 +1380,22 @@
    "cell_type": "code",
    "execution_count": 25,
    "id": "0d0a0f29",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:07.263765Z",
+     "iopub.status.busy": "2026-11-09T19:58:07.263275Z",
+     "iopub.status.idle": "2026-11-09T19:58:07.324090Z",
+     "shell.execute_reply": "2026-11-09T19:58:07.319223Z"
+    },
+    "papermill": {
+     "duration": 0.082449,
+     "end_time": "2026-11-09T19:58:07.327023",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.244574",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "# install by stage number\n",
@@ -820,7 +1405,16 @@
   {
    "cell_type": "markdown",
    "id": "5d194105",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.019624,
+     "end_time": "2026-11-09T19:58:07.366046",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.346422",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 3.5 Set the Grouping of Joint Entities"
    ]
@@ -828,7 +1422,16 @@
   {
    "cell_type": "markdown",
    "id": "01f4a149",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020943,
+     "end_time": "2026-11-09T19:58:07.415402",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.394459",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a group called \"Joint Group\"."
    ]
@@ -837,7 +1440,22 @@
    "cell_type": "code",
    "execution_count": 26,
    "id": "eec7a672",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:07.456391Z",
+     "iopub.status.busy": "2026-11-09T19:58:07.455435Z",
+     "iopub.status.idle": "2026-11-09T19:58:07.480818Z",
+     "shell.execute_reply": "2026-11-09T19:58:07.477985Z"
+    },
+    "papermill": {
+     "duration": 0.045748,
+     "end_time": "2026-11-09T19:58:07.484182",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.438434",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "jointGroup = model.getAllGroups()[2]\n",
@@ -848,7 +1466,16 @@
   {
    "cell_type": "markdown",
    "id": "661f1651",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.023756,
+     "end_time": "2026-11-09T19:58:07.537660",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.513904",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set the joint to be in this group from stage 1."
    ]
@@ -857,7 +1484,22 @@
    "cell_type": "code",
    "execution_count": 27,
    "id": "6c4398fe",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:07.586557Z",
+     "iopub.status.busy": "2026-11-09T19:58:07.585241Z",
+     "iopub.status.idle": "2026-11-09T19:58:07.605712Z",
+     "shell.execute_reply": "2026-11-09T19:58:07.601704Z"
+    },
+    "papermill": {
+     "duration": 0.046708,
+     "end_time": "2026-11-09T19:58:07.608900",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.562192",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "joint.setGrouping(1, jointGroupName)"
@@ -866,7 +1508,16 @@
   {
    "cell_type": "markdown",
    "id": "3786d008",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.027503,
+     "end_time": "2026-11-09T19:58:07.656629",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.629126",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "## 4. Composite Liner Control"
    ]
@@ -874,7 +1525,16 @@
   {
    "cell_type": "markdown",
    "id": "1aef33f4",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018687,
+     "end_time": "2026-11-09T19:58:07.699328",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.680641",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 4.1 Select Composite Liner Entity"
    ]
@@ -882,7 +1542,16 @@
   {
    "cell_type": "markdown",
    "id": "0785149d",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.017796,
+     "end_time": "2026-11-09T19:58:07.733864",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.716068",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Select composite liners in the model by defining a region. The same cylinderRegion can be reused."
    ]
@@ -891,7 +1560,22 @@
    "cell_type": "code",
    "execution_count": 28,
    "id": "bf89fc7d",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:07.766623Z",
+     "iopub.status.busy": "2026-11-09T19:58:07.766099Z",
+     "iopub.status.idle": "2026-11-09T19:58:07.830178Z",
+     "shell.execute_reply": "2026-11-09T19:58:07.828107Z"
+    },
+    "papermill": {
+     "duration": 0.082756,
+     "end_time": "2026-11-09T19:58:07.832808",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.750052",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "compositeLiner = model.Selection.getSupportEntities(SupportTypes.COMPOSITE_LINER, cylinderRegion)[0]"
@@ -900,7 +1584,16 @@
   {
    "cell_type": "markdown",
    "id": "aecea3a6",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.013462,
+     "end_time": "2026-11-09T19:58:07.863639",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.850177",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 4.2 Rename Composite Liner Entity"
    ]
@@ -908,7 +1601,16 @@
   {
    "cell_type": "markdown",
    "id": "77f0123e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.013613,
+     "end_time": "2026-11-09T19:58:07.896370",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.882757",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Rename the composite liner to \"Tunnel Composite Liner\""
    ]
@@ -917,7 +1619,22 @@
    "cell_type": "code",
    "execution_count": 29,
    "id": "8c356c93",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:07.940713Z",
+     "iopub.status.busy": "2026-11-09T19:58:07.939683Z",
+     "iopub.status.idle": "2026-11-09T19:58:07.953531Z",
+     "shell.execute_reply": "2026-11-09T19:58:07.952152Z"
+    },
+    "papermill": {
+     "duration": 0.04021,
+     "end_time": "2026-11-09T19:58:07.957004",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.916794",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "compositeLiner.setName(\"Tunnel Composite Liner\")"
@@ -926,7 +1643,16 @@
   {
    "cell_type": "markdown",
    "id": "da171970",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018726,
+     "end_time": "2026-11-09T19:58:08.000619",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:07.981893",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 4.3 Set Composite Liner Property to Composite Liner Entity"
    ]
@@ -934,7 +1660,16 @@
   {
    "cell_type": "markdown",
    "id": "06c84d10",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.023879,
+     "end_time": "2026-11-09T19:58:08.050199",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.026320",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a new composite liner property for the tunnel."
    ]
@@ -943,7 +1678,22 @@
    "cell_type": "code",
    "execution_count": 30,
    "id": "1453b033",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:08.122720Z",
+     "iopub.status.busy": "2026-11-09T19:58:08.121294Z",
+     "iopub.status.idle": "2026-11-09T19:58:08.311936Z",
+     "shell.execute_reply": "2026-11-09T19:58:08.309065Z"
+    },
+    "papermill": {
+     "duration": 0.236704,
+     "end_time": "2026-11-09T19:58:08.315013",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.078309",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "newCompositeLinerName = \"Tunnel Liner\"\n",
@@ -954,7 +1704,16 @@
   {
    "cell_type": "markdown",
    "id": "a185d43e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.022432,
+     "end_time": "2026-11-09T19:58:08.361734",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.339302",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set \"Tunnel Liner\" property to the new composite liner."
    ]
@@ -963,7 +1722,22 @@
    "cell_type": "code",
    "execution_count": 31,
    "id": "57fd171c",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:08.405093Z",
+     "iopub.status.busy": "2026-11-09T19:58:08.404043Z",
+     "iopub.status.idle": "2026-11-09T19:58:08.525740Z",
+     "shell.execute_reply": "2026-11-09T19:58:08.522611Z"
+    },
+    "papermill": {
+     "duration": 0.146603,
+     "end_time": "2026-11-09T19:58:08.530494",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.383891",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "compositeLiner.setProperty(newCompositeLinerProperty)"
@@ -972,7 +1746,16 @@
   {
    "cell_type": "markdown",
    "id": "596c2ad2",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.023542,
+     "end_time": "2026-11-09T19:58:08.576103",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.552561",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 4.4 Set Composite Liner Entity's Installation Stage and Removal Stage"
    ]
@@ -980,7 +1763,16 @@
   {
    "cell_type": "markdown",
    "id": "950fb84e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.02423,
+     "end_time": "2026-11-09T19:58:08.625254",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.601024",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Install composite liner at stage 3."
    ]
@@ -989,7 +1781,22 @@
    "cell_type": "code",
    "execution_count": 32,
    "id": "c9db6f41",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:08.661434Z",
+     "iopub.status.busy": "2026-11-09T19:58:08.660887Z",
+     "iopub.status.idle": "2026-11-09T19:58:08.723031Z",
+     "shell.execute_reply": "2026-11-09T19:58:08.719272Z"
+    },
+    "papermill": {
+     "duration": 0.083126,
+     "end_time": "2026-11-09T19:58:08.726318",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.643192",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "# install by stage number\n",
@@ -999,7 +1806,16 @@
   {
    "cell_type": "markdown",
    "id": "dc8d4e14",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.026115,
+     "end_time": "2026-11-09T19:58:08.772681",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.746566",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 4.5 Set the Grouping of Composite Liner Entities"
    ]
@@ -1007,7 +1823,16 @@
   {
    "cell_type": "markdown",
    "id": "fef9cb7e",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.022325,
+     "end_time": "2026-11-09T19:58:08.820449",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.798124",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a group called \"Composite Liner Installation Group\"."
    ]
@@ -1016,7 +1841,22 @@
    "cell_type": "code",
    "execution_count": 33,
    "id": "f1f87ec2",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:08.867151Z",
+     "iopub.status.busy": "2026-11-09T19:58:08.866088Z",
+     "iopub.status.idle": "2026-11-09T19:58:08.889123Z",
+     "shell.execute_reply": "2026-11-09T19:58:08.885835Z"
+    },
+    "papermill": {
+     "duration": 0.04743,
+     "end_time": "2026-11-09T19:58:08.891656",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.844226",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "compositeLinerInstallationGroup = model.getAllGroups()[3]\n",
@@ -1027,7 +1867,16 @@
   {
    "cell_type": "markdown",
    "id": "31bc6545",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.019546,
+     "end_time": "2026-11-09T19:58:08.930485",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.910939",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set both beams to this group at stage 2."
    ]
@@ -1036,7 +1885,22 @@
    "cell_type": "code",
    "execution_count": 34,
    "id": "9698a5d1",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:08.969574Z",
+     "iopub.status.busy": "2026-11-09T19:58:08.968620Z",
+     "iopub.status.idle": "2026-11-09T19:58:08.999122Z",
+     "shell.execute_reply": "2026-11-09T19:58:08.996188Z"
+    },
+    "papermill": {
+     "duration": 0.055138,
+     "end_time": "2026-11-09T19:58:09.002498",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:08.947360",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "compositeLiner.setGrouping(2, compositeLinerInstallationGroupName)"
@@ -1045,7 +1909,16 @@
   {
    "cell_type": "markdown",
    "id": "9584e59a",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.023273,
+     "end_time": "2026-11-09T19:58:09.049960",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.026687",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "## 5. Pile Control"
    ]
@@ -1053,7 +1926,16 @@
   {
    "cell_type": "markdown",
    "id": "55f2fe1b",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.01603,
+     "end_time": "2026-11-09T19:58:09.084228",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.068198",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 5.1 Select Pile Entity"
    ]
@@ -1061,7 +1943,16 @@
   {
    "cell_type": "markdown",
    "id": "9afc9431",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.015525,
+     "end_time": "2026-11-09T19:58:09.115407",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.099882",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Select beams in the model by defining a region and by name. The group pile is currently installed at stage 1. After defining the region, providing the stage number can further filter the piles. Single pile can be filtered by stage number as well."
    ]
@@ -1070,7 +1961,22 @@
    "cell_type": "code",
    "execution_count": 35,
    "id": "a52759dc",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.153732Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.153053Z",
+     "iopub.status.idle": "2026-11-09T19:58:09.183370Z",
+     "shell.execute_reply": "2026-11-09T19:58:09.181910Z"
+    },
+    "papermill": {
+     "duration": 0.053831,
+     "end_time": "2026-11-09T19:58:09.185599",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.131768",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "groupPile = model.Selection.getSupportEntities(SupportTypes.PILE, Cube(Point(10, 8, -10), Point(25, 22, 2)), stageNumber=1)[0]\n",
@@ -1080,7 +1986,16 @@
   {
    "cell_type": "markdown",
    "id": "d37805c7",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.015644,
+     "end_time": "2026-11-09T19:58:09.215438",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.199794",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 5.2 Rename Pile Entity"
    ]
@@ -1088,7 +2003,16 @@
   {
    "cell_type": "markdown",
    "id": "1b319e76",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.013251,
+     "end_time": "2026-11-09T19:58:09.251666",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.238415",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Rename both beams."
    ]
@@ -1097,7 +2021,22 @@
    "cell_type": "code",
    "execution_count": 36,
    "id": "6c46d6fd",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.290147Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.288958Z",
+     "iopub.status.idle": "2026-11-09T19:58:09.314599Z",
+     "shell.execute_reply": "2026-11-09T19:58:09.312476Z"
+    },
+    "papermill": {
+     "duration": 0.048504,
+     "end_time": "2026-11-09T19:58:09.317130",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.268626",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "groupPile.setName(\"Pile Pattern\")\n",
@@ -1107,7 +2046,16 @@
   {
    "cell_type": "markdown",
    "id": "7dc06b91",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.018041,
+     "end_time": "2026-11-09T19:58:09.352822",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.334781",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 5.3 Set Pile Property to Pile Entity"
    ]
@@ -1115,7 +2063,16 @@
   {
    "cell_type": "markdown",
    "id": "bdec7fc1",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.021589,
+     "end_time": "2026-11-09T19:58:09.392760",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.371171",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Get Pile 2 property."
    ]
@@ -1124,7 +2081,22 @@
    "cell_type": "code",
    "execution_count": 37,
    "id": "5e69c415",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.443068Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.442657Z",
+     "iopub.status.idle": "2026-11-09T19:58:09.461961Z",
+     "shell.execute_reply": "2026-11-09T19:58:09.460594Z"
+    },
+    "papermill": {
+     "duration": 0.04475,
+     "end_time": "2026-11-09T19:58:09.464167",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.419417",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "newPileProperty = model.getPilePropertyByName(\"Pile 2\")"
@@ -1133,7 +2105,16 @@
   {
    "cell_type": "markdown",
    "id": "36cb1994",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.013102,
+     "end_time": "2026-11-09T19:58:09.495047",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.481945",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set the new pile property to the pile group."
    ]
@@ -1142,7 +2123,22 @@
    "cell_type": "code",
    "execution_count": 38,
    "id": "a708fce6",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.528124Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.527464Z",
+     "iopub.status.idle": "2026-11-09T19:58:09.582178Z",
+     "shell.execute_reply": "2026-11-09T19:58:09.579359Z"
+    },
+    "papermill": {
+     "duration": 0.074823,
+     "end_time": "2026-11-09T19:58:09.584520",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.509697",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "groupPile.setProperty(newPileProperty)"
@@ -1151,7 +2147,16 @@
   {
    "cell_type": "markdown",
    "id": "2d1d7e8f",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.020275,
+     "end_time": "2026-11-09T19:58:09.622997",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.602722",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 5.4 Set Pile Entity's Installation Stage and Removal Stage"
    ]
@@ -1159,7 +2164,16 @@
   {
    "cell_type": "markdown",
    "id": "3dc4beb8",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.015092,
+     "end_time": "2026-11-09T19:58:09.661908",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.646816",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set all piles to be installed at stage 5."
    ]
@@ -1168,7 +2182,22 @@
    "cell_type": "code",
    "execution_count": 39,
    "id": "c6710361",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.705699Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.705140Z",
+     "iopub.status.idle": "2026-11-09T19:58:09.793258Z",
+     "shell.execute_reply": "2026-11-09T19:58:09.790597Z"
+    },
+    "papermill": {
+     "duration": 0.117468,
+     "end_time": "2026-11-09T19:58:09.796377",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.678909",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "# install by stage number\n",
@@ -1179,7 +2208,16 @@
   {
    "cell_type": "markdown",
    "id": "b74f26c7",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.021312,
+     "end_time": "2026-11-09T19:58:09.837036",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.815724",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "### 5.5 Set the Grouping of Pile Entities"
    ]
@@ -1187,7 +2225,16 @@
   {
    "cell_type": "markdown",
    "id": "58a2d9b0",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.017553,
+     "end_time": "2026-11-09T19:58:09.874243",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.856690",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Create a group called \"Pile Installation Group\"."
    ]
@@ -1196,7 +2243,22 @@
    "cell_type": "code",
    "execution_count": 40,
    "id": "c803cd7e",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.910231Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.909691Z",
+     "iopub.status.idle": "2026-11-09T19:58:09.933358Z",
+     "shell.execute_reply": "2026-11-09T19:58:09.931438Z"
+    },
+    "papermill": {
+     "duration": 0.044416,
+     "end_time": "2026-11-09T19:58:09.935233",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.890817",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "pileInstallationGroupName = \"Pile Installation Group\"\n",
@@ -1206,7 +2268,16 @@
   {
    "cell_type": "markdown",
    "id": "a3e1ab99",
-   "metadata": {},
+   "metadata": {
+    "papermill": {
+     "duration": 0.015536,
+     "end_time": "2026-11-09T19:58:09.967654",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.952118",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "source": [
     "Set both beams to this group at stage 2."
    ]
@@ -1215,7 +2286,22 @@
    "cell_type": "code",
    "execution_count": 41,
    "id": "081d5482",
-   "metadata": {},
+   "metadata": {
+    "execution": {
+     "iopub.execute_input": "2026-11-09T19:58:09.999454Z",
+     "iopub.status.busy": "2026-11-09T19:58:09.998912Z",
+     "iopub.status.idle": "2026-11-09T19:58:10.044539Z",
+     "shell.execute_reply": "2026-11-09T19:58:10.042124Z"
+    },
+    "papermill": {
+     "duration": 0.064587,
+     "end_time": "2026-11-09T19:58:10.047046",
+     "exception": false,
+     "start_time": "2026-11-09T19:58:09.982459",
+     "status": "completed"
+    },
+    "tags": []
+   },
    "outputs": [],
    "source": [
     "groupPile.setGrouping(5, pileInstallationGroupName)\n",
@@ -1227,10 +2313,10 @@
    "id": "3852fe39",
    "metadata": {
     "papermill": {
-     "duration": 0.014406,
-     "end_time": "2026-03-13T21:03:11.014903",
+     "duration": 0.017883,
+     "end_time": "2026-11-09T19:58:10.084037",
      "exception": false,
-     "start_time": "2026-03-13T21:03:11.000497",
+     "start_time": "2026-11-09T19:58:10.066154",
      "status": "completed"
     },
     "tags": []
@@ -1245,16 +2331,16 @@
    "id": "0cf5fc5d",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:03:11.050057Z",
-     "iopub.status.busy": "2026-03-13T21:03:11.049103Z",
-     "iopub.status.idle": "2026-03-13T21:03:16.273947Z",
-     "shell.execute_reply": "2026-03-13T21:03:16.271587Z"
+     "iopub.execute_input": "2026-11-09T19:58:10.120501Z",
+     "iopub.status.busy": "2026-11-09T19:58:10.119989Z",
+     "iopub.status.idle": "2026-11-09T19:58:13.725009Z",
+     "shell.execute_reply": "2026-11-09T19:58:13.723379Z"
     },
     "papermill": {
-     "duration": 5.243518,
-     "end_time": "2026-03-13T21:03:16.275668",
+     "duration": 3.626284,
+     "end_time": "2026-11-09T19:58:13.726575",
      "exception": false,
-     "start_time": "2026-03-13T21:03:11.032150",
+     "start_time": "2026-11-09T19:58:10.100291",
      "status": "completed"
     },
     "tags": []
@@ -1269,10 +2355,10 @@
    "id": "667cb451",
    "metadata": {
     "papermill": {
-     "duration": 0.013632,
-     "end_time": "2026-03-13T21:03:16.299931",
+     "duration": 0.012354,
+     "end_time": "2026-11-09T19:58:13.751023",
      "exception": false,
-     "start_time": "2026-03-13T21:03:16.286299",
+     "start_time": "2026-11-09T19:58:13.738669",
      "status": "completed"
     },
     "tags": []
@@ -1287,16 +2373,16 @@
    "id": "fff2d9ca",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:03:16.327027Z",
-     "iopub.status.busy": "2026-03-13T21:03:16.326067Z",
-     "iopub.status.idle": "2026-03-13T21:03:24.575082Z",
-     "shell.execute_reply": "2026-03-13T21:03:24.569960Z"
+     "iopub.execute_input": "2026-11-09T19:58:13.777025Z",
+     "iopub.status.busy": "2026-11-09T19:58:13.776614Z",
+     "iopub.status.idle": "2026-11-09T19:58:17.825829Z",
+     "shell.execute_reply": "2026-11-09T19:58:17.822194Z"
     },
     "papermill": {
-     "duration": 8.269437,
-     "end_time": "2026-03-13T21:03:24.580313",
+     "duration": 4.066384,
+     "end_time": "2026-11-09T19:58:17.828669",
      "exception": false,
-     "start_time": "2026-03-13T21:03:16.310876",
+     "start_time": "2026-11-09T19:58:13.762285",
      "status": "completed"
     },
     "tags": []
@@ -1311,10 +2397,10 @@
    "id": "43eeab6f",
    "metadata": {
     "papermill": {
-     "duration": 0.015454,
-     "end_time": "2026-03-13T21:03:24.610015",
+     "duration": 0.037732,
+     "end_time": "2026-11-09T19:58:17.907059",
      "exception": false,
-     "start_time": "2026-03-13T21:03:24.594561",
+     "start_time": "2026-11-09T19:58:17.869327",
      "status": "completed"
     },
     "tags": []
@@ -1325,20 +2411,20 @@
   },
   {
    "cell_type": "code",
-   "execution_count": 45,
+   "execution_count": 44,
    "id": "9290ac37",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-03-13T21:03:24.642230Z",
-     "iopub.status.busy": "2026-03-13T21:03:24.641374Z",
-     "iopub.status.idle": "2026-03-13T21:04:35.020253Z",
-     "shell.execute_reply": "2026-03-13T21:04:35.018256Z"
+     "iopub.execute_input": "2026-11-09T19:58:17.981945Z",
+     "iopub.status.busy": "2026-11-09T19:58:17.980918Z",
+     "iopub.status.idle": "2026-11-09T19:59:14.503157Z",
+     "shell.execute_reply": "2026-11-09T19:59:14.501948Z"
     },
     "papermill": {
-     "duration": 70.397692,
-     "end_time": "2026-03-13T21:04:35.022117",
+     "duration": 56.565347,
+     "end_time": "2026-11-09T19:59:14.504591",
      "exception": false,
-     "start_time": "2026-03-13T21:03:24.624425",
+     "start_time": "2026-11-09T19:58:17.939244",
      "status": "completed"
     },
     "tags": []
@@ -1348,7 +2434,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "2026-09-16 16:51:54,904 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60111...\n"
+      "2026-11-09 14:58:18,034 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60111...\n"
      ]
     }
    ],
@@ -1591,14 +2677,14 @@
   },
   "papermill": {
    "default_parameters": {},
-   "duration": 132.181803,
-   "end_time": "2026-03-13T21:04:37.079250",
+   "duration": 167.038402,
+   "end_time": "2026-11-09T19:59:16.830161",
    "environment_variables": {},
    "exception": null,
-   "input_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\model\\restraints_example.ipynb",
-   "output_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\model\\restraints_example.ipynb",
+   "input_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\model\\support_control_example.ipynb",
+   "output_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\model\\support_control_example.ipynb",
    "parameters": {},
-   "start_time": "2026-03-13T21:02:24.897447",
+   "start_time": "2026-11-09T19:56:29.791759",
    "version": "2.6.0"
   }
  },

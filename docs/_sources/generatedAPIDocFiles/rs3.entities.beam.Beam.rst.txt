@@ -1,0 +1,7 @@
+rs3.entities.beam.Beam module
+=============================
+
+.. automodule:: rs3.entities.beam.Beam
+   :members:
+   :show-inheritance:
+   :undoc-members:

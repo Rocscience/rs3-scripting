@@ -1,0 +1,14 @@
+rs3.entities.joint package
+==========================
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.joint.Joint
+
+
+.. automodule:: rs3.entities.joint
+   :members:
+   :show-inheritance:
+   :undoc-members:

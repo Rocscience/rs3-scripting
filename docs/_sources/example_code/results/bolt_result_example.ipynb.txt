@@ -5,10 +5,10 @@
    "id": "3953d19e",
    "metadata": {
     "papermill": {
-     "duration": 0.003357,
-     "end_time": "2026-09-16T18:27:30.004485",
+     "duration": 0.006327,
+     "end_time": "2026-11-09T21:30:11.672004",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.001128",
+     "start_time": "2026-11-09T21:30:11.665677",
      "status": "completed"
     },
     "tags": []
@@ -23,10 +23,10 @@
    "id": "d3bad902",
    "metadata": {
     "papermill": {
-     "duration": 0.004564,
-     "end_time": "2026-09-16T18:27:30.014652",
+     "duration": 0.005687,
+     "end_time": "2026-11-09T21:30:11.683560",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.010088",
+     "start_time": "2026-11-09T21:30:11.677873",
      "status": "completed"
     },
     "tags": []
@@ -41,16 +41,16 @@
    "id": "0d48abd5",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:27:30.027930Z",
-     "iopub.status.busy": "2026-09-16T18:27:30.027469Z",
-     "iopub.status.idle": "2026-09-16T18:27:30.396247Z",
-     "shell.execute_reply": "2026-09-16T18:27:30.395047Z"
+     "iopub.execute_input": "2026-11-09T21:30:11.698810Z",
+     "iopub.status.busy": "2026-11-09T21:30:11.698114Z",
+     "iopub.status.idle": "2026-11-09T21:30:12.099157Z",
+     "shell.execute_reply": "2026-11-09T21:30:12.097781Z"
     },
     "papermill": {
-     "duration": 0.376937,
-     "end_time": "2026-09-16T18:27:30.397520",
+     "duration": 0.41187,
+     "end_time": "2026-11-09T21:30:12.100693",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.020583",
+     "start_time": "2026-11-09T21:30:11.688823",
      "status": "completed"
     },
     "tags": []
@@ -68,10 +68,10 @@
    "id": "6375a745",
    "metadata": {
     "papermill": {
-     "duration": 0.004025,
-     "end_time": "2026-09-16T18:27:30.405496",
+     "duration": 0.00415,
+     "end_time": "2026-11-09T21:30:12.109234",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.401471",
+     "start_time": "2026-11-09T21:30:12.105084",
      "status": "completed"
     },
     "tags": []
@@ -86,16 +86,16 @@
    "id": "01397a19",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:27:30.415132Z",
-     "iopub.status.busy": "2026-09-16T18:27:30.414658Z",
-     "iopub.status.idle": "2026-09-16T18:27:30.421276Z",
-     "shell.execute_reply": "2026-09-16T18:27:30.419093Z"
+     "iopub.execute_input": "2026-11-09T21:30:12.118821Z",
+     "iopub.status.busy": "2026-11-09T21:30:12.118349Z",
+     "iopub.status.idle": "2026-11-09T21:30:12.123111Z",
+     "shell.execute_reply": "2026-11-09T21:30:12.122034Z"
     },
     "papermill": {
-     "duration": 0.014132,
-     "end_time": "2026-09-16T18:27:30.423258",
+     "duration": 0.011533,
+     "end_time": "2026-11-09T21:30:12.124536",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.409126",
+     "start_time": "2026-11-09T21:30:12.113003",
      "status": "completed"
     },
     "tags": []
@@ -110,10 +110,10 @@
    "id": "2810d692",
    "metadata": {
     "papermill": {
-     "duration": 0.006798,
-     "end_time": "2026-09-16T18:27:30.435741",
+     "duration": 0.007163,
+     "end_time": "2026-11-09T21:30:12.138425",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.428943",
+     "start_time": "2026-11-09T21:30:12.131262",
      "status": "completed"
     },
     "tags": []
@@ -128,16 +128,16 @@
    "id": "5f12be77",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:27:30.447953Z",
-     "iopub.status.busy": "2026-09-16T18:27:30.447351Z",
-     "iopub.status.idle": "2026-09-16T18:28:14.650248Z",
-     "shell.execute_reply": "2026-09-16T18:28:14.648707Z"
+     "iopub.execute_input": "2026-11-09T21:30:12.150472Z",
+     "iopub.status.busy": "2026-11-09T21:30:12.149709Z",
+     "iopub.status.idle": "2026-11-09T21:30:41.849269Z",
+     "shell.execute_reply": "2026-11-09T21:30:41.846939Z"
     },
     "papermill": {
-     "duration": 44.211198,
-     "end_time": "2026-09-16T18:28:14.651495",
+     "duration": 29.708019,
+     "end_time": "2026-11-09T21:30:41.850811",
      "exception": false,
-     "start_time": "2026-09-16T18:27:30.440297",
+     "start_time": "2026-11-09T21:30:12.142792",
      "status": "completed"
     },
     "tags": []
@@ -147,7 +147,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "2026-09-16 14:27:30,456 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60503...\n"
+      "2026-11-09 16:30:12,159 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60503...\n"
      ]
     }
    ],
@@ -161,10 +161,10 @@
    "id": "0b043869",
    "metadata": {
     "papermill": {
-     "duration": 0.003169,
-     "end_time": "2026-09-16T18:28:14.658239",
+     "duration": 0.004253,
+     "end_time": "2026-11-09T21:30:41.859017",
      "exception": false,
-     "start_time": "2026-09-16T18:28:14.655070",
+     "start_time": "2026-11-09T21:30:41.854764",
      "status": "completed"
     },
     "tags": []
@@ -179,16 +179,16 @@
    "id": "dc33efd2",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:14.665399Z",
-     "iopub.status.busy": "2026-09-16T18:28:14.664924Z",
-     "iopub.status.idle": "2026-09-16T18:28:14.674943Z",
-     "shell.execute_reply": "2026-09-16T18:28:14.673237Z"
+     "iopub.execute_input": "2026-11-09T21:30:41.872286Z",
+     "iopub.status.busy": "2026-11-09T21:30:41.871517Z",
+     "iopub.status.idle": "2026-11-09T21:30:41.908601Z",
+     "shell.execute_reply": "2026-11-09T21:30:41.906475Z"
     },
     "papermill": {
-     "duration": 0.016372,
-     "end_time": "2026-09-16T18:28:14.677093",
+     "duration": 0.046166,
+     "end_time": "2026-11-09T21:30:41.910539",
      "exception": false,
-     "start_time": "2026-09-16T18:28:14.660721",
+     "start_time": "2026-11-09T21:30:41.864373",
      "status": "completed"
     },
     "tags": []
@@ -203,10 +203,10 @@
    "id": "fa1ba63d",
    "metadata": {
     "papermill": {
-     "duration": 0.0038,
-     "end_time": "2026-09-16T18:28:14.685033",
+     "duration": 0.005142,
+     "end_time": "2026-11-09T21:30:41.919872",
      "exception": false,
-     "start_time": "2026-09-16T18:28:14.681233",
+     "start_time": "2026-11-09T21:30:41.914730",
      "status": "completed"
     },
     "tags": []
@@ -221,16 +221,16 @@
    "id": "68a779ea",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:14.694434Z",
-     "iopub.status.busy": "2026-09-16T18:28:14.693876Z",
-     "iopub.status.idle": "2026-09-16T18:28:30.801190Z",
-     "shell.execute_reply": "2026-09-16T18:28:30.794497Z"
+     "iopub.execute_input": "2026-11-09T21:30:41.934155Z",
+     "iopub.status.busy": "2026-11-09T21:30:41.933443Z",
+     "iopub.status.idle": "2026-11-09T21:30:57.533478Z",
+     "shell.execute_reply": "2026-11-09T21:30:57.527867Z"
     },
     "papermill": {
-     "duration": 16.117664,
-     "end_time": "2026-09-16T18:28:30.806575",
+     "duration": 15.611559,
+     "end_time": "2026-11-09T21:30:57.537318",
      "exception": false,
-     "start_time": "2026-09-16T18:28:14.688911",
+     "start_time": "2026-11-09T21:30:41.925759",
      "status": "completed"
     },
     "tags": []
@@ -245,10 +245,10 @@
    "id": "77e01601",
    "metadata": {
     "papermill": {
-     "duration": 0.01572,
-     "end_time": "2026-09-16T18:28:30.836848",
+     "duration": 0.008625,
+     "end_time": "2026-11-09T21:30:57.556945",
      "exception": false,
-     "start_time": "2026-09-16T18:28:30.821128",
+     "start_time": "2026-11-09T21:30:57.548320",
      "status": "completed"
     },
     "tags": []
@@ -262,10 +262,10 @@
    "id": "3dfa67c3",
    "metadata": {
     "papermill": {
-     "duration": 0.015525,
-     "end_time": "2026-09-16T18:28:30.869006",
+     "duration": 0.013375,
+     "end_time": "2026-11-09T21:30:57.582343",
      "exception": false,
-     "start_time": "2026-09-16T18:28:30.853481",
+     "start_time": "2026-11-09T21:30:57.568968",
      "status": "completed"
     },
     "tags": []
@@ -282,16 +282,16 @@
    "id": "c3a02dcd",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:30.912093Z",
-     "iopub.status.busy": "2026-09-16T18:28:30.910500Z",
-     "iopub.status.idle": "2026-09-16T18:28:30.933899Z",
-     "shell.execute_reply": "2026-09-16T18:28:30.928781Z"
+     "iopub.execute_input": "2026-11-09T21:30:57.607782Z",
+     "iopub.status.busy": "2026-11-09T21:30:57.606452Z",
+     "iopub.status.idle": "2026-11-09T21:30:57.618741Z",
+     "shell.execute_reply": "2026-11-09T21:30:57.615943Z"
     },
     "papermill": {
-     "duration": 0.052253,
-     "end_time": "2026-09-16T18:28:30.939798",
+     "duration": 0.027965,
+     "end_time": "2026-11-09T21:30:57.622012",
      "exception": false,
-     "start_time": "2026-09-16T18:28:30.887545",
+     "start_time": "2026-11-09T21:30:57.594047",
      "status": "completed"
     },
     "tags": []
@@ -309,10 +309,10 @@
    "id": "0c52ef31",
    "metadata": {
     "papermill": {
-     "duration": 0.011667,
-     "end_time": "2026-09-16T18:28:30.961199",
+     "duration": 0.016216,
+     "end_time": "2026-11-09T21:30:57.652814",
      "exception": false,
-     "start_time": "2026-09-16T18:28:30.949532",
+     "start_time": "2026-11-09T21:30:57.636598",
      "status": "completed"
     },
     "tags": []
@@ -329,16 +329,16 @@
    "id": "e1bf1c47",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:30.991320Z",
-     "iopub.status.busy": "2026-09-16T18:28:30.990183Z",
-     "iopub.status.idle": "2026-09-16T18:28:32.437624Z",
-     "shell.execute_reply": "2026-09-16T18:28:32.434722Z"
+     "iopub.execute_input": "2026-11-09T21:30:57.691988Z",
+     "iopub.status.busy": "2026-11-09T21:30:57.687738Z",
+     "iopub.status.idle": "2026-11-09T21:30:58.424359Z",
+     "shell.execute_reply": "2026-11-09T21:30:58.419945Z"
     },
     "papermill": {
-     "duration": 1.465572,
-     "end_time": "2026-09-16T18:28:32.440156",
+     "duration": 0.756095,
+     "end_time": "2026-11-09T21:30:58.427247",
      "exception": false,
-     "start_time": "2026-09-16T18:28:30.974584",
+     "start_time": "2026-11-09T21:30:57.671152",
      "status": "completed"
     },
     "tags": []
@@ -354,10 +354,10 @@
    "id": "90d686fd",
    "metadata": {
     "papermill": {
-     "duration": 0.013441,
-     "end_time": "2026-09-16T18:28:32.465874",
+     "duration": 0.00646,
+     "end_time": "2026-11-09T21:30:58.441195",
      "exception": false,
-     "start_time": "2026-09-16T18:28:32.452433",
+     "start_time": "2026-11-09T21:30:58.434735",
      "status": "completed"
     },
     "tags": []
@@ -374,16 +374,16 @@
    "id": "992d3346",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:32.501580Z",
-     "iopub.status.busy": "2026-09-16T18:28:32.500411Z",
-     "iopub.status.idle": "2026-09-16T18:28:32.744295Z",
-     "shell.execute_reply": "2026-09-16T18:28:32.739935Z"
+     "iopub.execute_input": "2026-11-09T21:30:58.457194Z",
+     "iopub.status.busy": "2026-11-09T21:30:58.456005Z",
+     "iopub.status.idle": "2026-11-09T21:30:58.637750Z",
+     "shell.execute_reply": "2026-11-09T21:30:58.635405Z"
     },
     "papermill": {
-     "duration": 0.266776,
-     "end_time": "2026-09-16T18:28:32.747695",
+     "duration": 0.192073,
+     "end_time": "2026-11-09T21:30:58.639661",
      "exception": false,
-     "start_time": "2026-09-16T18:28:32.480919",
+     "start_time": "2026-11-09T21:30:58.447588",
      "status": "completed"
     },
     "tags": []
@@ -398,10 +398,10 @@
    "id": "f1385d63",
    "metadata": {
     "papermill": {
-     "duration": 0.018626,
-     "end_time": "2026-09-16T18:28:32.782473",
+     "duration": 0.005552,
+     "end_time": "2026-11-09T21:30:58.652538",
      "exception": false,
-     "start_time": "2026-09-16T18:28:32.763847",
+     "start_time": "2026-11-09T21:30:58.646986",
      "status": "completed"
     },
     "tags": []
@@ -416,16 +416,16 @@
    "id": "68a91513",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:32.820459Z",
-     "iopub.status.busy": "2026-09-16T18:28:32.818716Z",
-     "iopub.status.idle": "2026-09-16T18:28:32.835733Z",
-     "shell.execute_reply": "2026-09-16T18:28:32.831326Z"
+     "iopub.execute_input": "2026-11-09T21:30:58.676887Z",
+     "iopub.status.busy": "2026-11-09T21:30:58.675308Z",
+     "iopub.status.idle": "2026-11-09T21:30:58.691590Z",
+     "shell.execute_reply": "2026-11-09T21:30:58.686490Z"
     },
     "papermill": {
-     "duration": 0.042407,
-     "end_time": "2026-09-16T18:28:32.838652",
+     "duration": 0.033076,
+     "end_time": "2026-11-09T21:30:58.696414",
      "exception": false,
-     "start_time": "2026-09-16T18:28:32.796245",
+     "start_time": "2026-11-09T21:30:58.663338",
      "status": "completed"
     },
     "tags": []
@@ -440,10 +440,10 @@
    "id": "2ada3fc8",
    "metadata": {
     "papermill": {
-     "duration": 0.020999,
-     "end_time": "2026-09-16T18:28:32.869875",
+     "duration": 0.010833,
+     "end_time": "2026-11-09T21:30:58.716773",
      "exception": false,
-     "start_time": "2026-09-16T18:28:32.848876",
+     "start_time": "2026-11-09T21:30:58.705940",
      "status": "completed"
     },
     "tags": []
@@ -458,16 +458,16 @@
    "id": "3e5170a9",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:32.913527Z",
-     "iopub.status.busy": "2026-09-16T18:28:32.911157Z",
-     "iopub.status.idle": "2026-09-16T18:28:34.052626Z",
-     "shell.execute_reply": "2026-09-16T18:28:34.047725Z"
+     "iopub.execute_input": "2026-11-09T21:30:58.737669Z",
+     "iopub.status.busy": "2026-11-09T21:30:58.736648Z",
+     "iopub.status.idle": "2026-11-09T21:30:59.291053Z",
+     "shell.execute_reply": "2026-11-09T21:30:59.288821Z"
     },
     "papermill": {
-     "duration": 1.167569,
-     "end_time": "2026-09-16T18:28:34.056598",
+     "duration": 0.565898,
+     "end_time": "2026-11-09T21:30:59.292714",
      "exception": false,
-     "start_time": "2026-09-16T18:28:32.889029",
+     "start_time": "2026-11-09T21:30:58.726816",
      "status": "completed"
     },
     "tags": []
@@ -482,10 +482,10 @@
    "id": "e8f00176",
    "metadata": {
     "papermill": {
-     "duration": 0.007761,
-     "end_time": "2026-09-16T18:28:34.074994",
+     "duration": 0.004547,
+     "end_time": "2026-11-09T21:30:59.302532",
      "exception": false,
-     "start_time": "2026-09-16T18:28:34.067233",
+     "start_time": "2026-11-09T21:30:59.297985",
      "status": "completed"
     },
     "tags": []
@@ -504,16 +504,16 @@
    "id": "1aac0004",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:34.099568Z",
-     "iopub.status.busy": "2026-09-16T18:28:34.098421Z",
-     "iopub.status.idle": "2026-09-16T18:28:34.117149Z",
-     "shell.execute_reply": "2026-09-16T18:28:34.114192Z"
+     "iopub.execute_input": "2026-11-09T21:30:59.313252Z",
+     "iopub.status.busy": "2026-11-09T21:30:59.312626Z",
+     "iopub.status.idle": "2026-11-09T21:30:59.324351Z",
+     "shell.execute_reply": "2026-11-09T21:30:59.322117Z"
     },
     "papermill": {
-     "duration": 0.031976,
-     "end_time": "2026-09-16T18:28:34.119315",
+     "duration": 0.019928,
+     "end_time": "2026-11-09T21:30:59.326895",
      "exception": false,
-     "start_time": "2026-09-16T18:28:34.087339",
+     "start_time": "2026-11-09T21:30:59.306967",
      "status": "completed"
     },
     "tags": []
@@ -524,8 +524,8 @@
      "output_type": "stream",
      "text": [
       "Bolt element ID 87399, nodal results:\n",
-      "  Node 15249: (x, y, z, Axial Force, Total Displacement) = (10.36430198810137, 14.00024, -9.069242046342069, 75.04676297810161, 0.026644029811944064)\n",
-      "  Node 15250: (x, y, z, Axial Force, Total Displacement) = (10.367334412616781, 14.00024, -9.057431539950944, 75.04676297810161, 0.02644257771342902)\n"
+      "  Node 15249: (x, y, z, Axial Force, Total Displacement) = (10.36430198810137, 14.00024, -9.069242046342069, 75.04676297806573, 0.02664402981193955)\n",
+      "  Node 15250: (x, y, z, Axial Force, Total Displacement) = (10.367334412616781, 14.00024, -9.057431539950944, 75.04676297806573, 0.026442577713424516)\n"
      ]
     }
    ],
@@ -552,10 +552,10 @@
    "id": "649242e3",
    "metadata": {
     "papermill": {
-     "duration": 0.009201,
-     "end_time": "2026-09-16T18:28:34.135414",
+     "duration": 0.003637,
+     "end_time": "2026-11-09T21:30:59.337384",
      "exception": false,
-     "start_time": "2026-09-16T18:28:34.126213",
+     "start_time": "2026-11-09T21:30:59.333747",
      "status": "completed"
     },
     "tags": []
@@ -570,16 +570,16 @@
    "id": "358e8f69",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:34.154441Z",
-     "iopub.status.busy": "2026-09-16T18:28:34.152348Z",
-     "iopub.status.idle": "2026-09-16T18:28:36.727346Z",
-     "shell.execute_reply": "2026-09-16T18:28:36.723753Z"
+     "iopub.execute_input": "2026-11-09T21:30:59.350009Z",
+     "iopub.status.busy": "2026-11-09T21:30:59.349297Z",
+     "iopub.status.idle": "2026-11-09T21:31:00.971986Z",
+     "shell.execute_reply": "2026-11-09T21:31:00.970225Z"
     },
     "papermill": {
-     "duration": 2.587514,
-     "end_time": "2026-09-16T18:28:36.729978",
+     "duration": 1.630769,
+     "end_time": "2026-11-09T21:31:00.973661",
      "exception": false,
-     "start_time": "2026-09-16T18:28:34.142464",
+     "start_time": "2026-11-09T21:30:59.342892",
      "status": "completed"
     },
     "tags": []
@@ -594,10 +594,10 @@
    "id": "8ac742b0",
    "metadata": {
     "papermill": {
-     "duration": 0.010308,
-     "end_time": "2026-09-16T18:28:36.748311",
+     "duration": 0.004913,
+     "end_time": "2026-11-09T21:31:00.984343",
      "exception": false,
-     "start_time": "2026-09-16T18:28:36.738003",
+     "start_time": "2026-11-09T21:31:00.979430",
      "status": "completed"
     },
     "tags": []
@@ -612,16 +612,16 @@
    "id": "f33b64cf",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:36.767855Z",
-     "iopub.status.busy": "2026-09-16T18:28:36.766833Z",
-     "iopub.status.idle": "2026-09-16T18:28:42.986657Z",
-     "shell.execute_reply": "2026-09-16T18:28:42.981162Z"
+     "iopub.execute_input": "2026-11-09T21:31:00.998039Z",
+     "iopub.status.busy": "2026-11-09T21:31:00.997138Z",
+     "iopub.status.idle": "2026-11-09T21:31:05.954854Z",
+     "shell.execute_reply": "2026-11-09T21:31:05.951486Z"
     },
     "papermill": {
-     "duration": 6.235023,
-     "end_time": "2026-09-16T18:28:42.989362",
+     "duration": 4.969419,
+     "end_time": "2026-11-09T21:31:05.957833",
      "exception": false,
-     "start_time": "2026-09-16T18:28:36.754339",
+     "start_time": "2026-11-09T21:31:00.988414",
      "status": "completed"
     },
     "tags": []
@@ -636,10 +636,10 @@
    "id": "e8262147",
    "metadata": {
     "papermill": {
-     "duration": 0.014703,
-     "end_time": "2026-09-16T18:28:43.018196",
+     "duration": 0.011521,
+     "end_time": "2026-11-09T21:31:05.982033",
      "exception": false,
-     "start_time": "2026-09-16T18:28:43.003493",
+     "start_time": "2026-11-09T21:31:05.970512",
      "status": "completed"
     },
     "tags": []
@@ -654,16 +654,16 @@
    "id": "18a14256",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:28:43.060202Z",
-     "iopub.status.busy": "2026-09-16T18:28:43.058355Z",
-     "iopub.status.idle": "2026-09-16T18:29:56.237980Z",
-     "shell.execute_reply": "2026-09-16T18:29:56.236301Z"
+     "iopub.execute_input": "2026-11-09T21:31:06.003854Z",
+     "iopub.status.busy": "2026-11-09T21:31:06.003084Z",
+     "iopub.status.idle": "2026-11-09T21:32:12.812174Z",
+     "shell.execute_reply": "2026-11-09T21:32:12.809886Z"
     },
     "papermill": {
-     "duration": 73.201205,
-     "end_time": "2026-09-16T18:29:56.239507",
+     "duration": 66.820177,
+     "end_time": "2026-11-09T21:32:12.813884",
      "exception": false,
-     "start_time": "2026-09-16T18:28:43.038302",
+     "start_time": "2026-11-09T21:31:05.993707",
      "status": "completed"
     },
     "tags": []
@@ -673,7 +673,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "2026-09-16 14:28:43,089 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60503...\n"
+      "2026-11-09 16:31:06,016 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60503...\n"
      ]
     },
     {
@@ -681,8 +681,8 @@
      "output_type": "stream",
      "text": [
       "Bolt element ID 87399, nodal results:\n",
-      "  Node 15249: (x, y, z, Axial Force, Total Displacement) = (10.36430198810137, 14.00024, -9.069242046342069, 75.04676297810161, 0.026644029811944064)\n",
-      "  Node 15250: (x, y, z, Axial Force, Total Displacement) = (10.367334412616781, 14.00024, -9.057431539950944, 75.04676297810161, 0.02644257771342902)\n"
+      "  Node 15249: (x, y, z, Axial Force, Total Displacement) = (10.36430198810137, 14.00024, -9.069242046342069, 75.04676297806573, 0.02664402981193955)\n",
+      "  Node 15250: (x, y, z, Axial Force, Total Displacement) = (10.367334412616781, 14.00024, -9.057431539950944, 75.04676297806573, 0.026442577713424516)\n"
      ]
     }
    ],
@@ -773,14 +773,14 @@
   },
   "papermill": {
    "default_parameters": {},
-   "duration": 150.355857,
-   "end_time": "2026-09-16T18:29:58.910498",
+   "duration": 125.145289,
+   "end_time": "2026-11-09T21:32:15.471015",
    "environment_variables": {},
    "exception": null,
-   "input_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Documentation\\docs\\example_code\\results\\bolt_result_example.ipynb",
-   "output_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Documentation\\docs\\example_code\\results\\bolt_result_example.ipynb",
+   "input_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\results\\bolt_result_example.ipynb",
+   "output_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\results\\bolt_result_example.ipynb",
    "parameters": {},
-   "start_time": "2026-09-16T18:27:28.554641",
+   "start_time": "2026-11-09T21:30:10.325726",
    "version": "2.6.0"
   }
  },

@@ -5,10 +5,10 @@
    "id": "3953d19e",
    "metadata": {
     "papermill": {
-     "duration": 0.003524,
-     "end_time": "2026-09-16T18:37:20.743229",
+     "duration": 0.006959,
+     "end_time": "2026-11-09T21:39:18.355579",
      "exception": false,
-     "start_time": "2026-09-16T18:37:20.739705",
+     "start_time": "2026-11-09T21:39:18.348620",
      "status": "completed"
     },
     "tags": []
@@ -23,10 +23,10 @@
    "id": "f80cb5cc",
    "metadata": {
     "papermill": {
-     "duration": 0.003367,
-     "end_time": "2026-09-16T18:37:20.750683",
+     "duration": 0.008145,
+     "end_time": "2026-11-09T21:39:18.370197",
      "exception": false,
-     "start_time": "2026-09-16T18:37:20.747316",
+     "start_time": "2026-11-09T21:39:18.362052",
      "status": "completed"
     },
     "tags": []
@@ -41,16 +41,16 @@
    "id": "0d48abd5",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:37:20.761672Z",
-     "iopub.status.busy": "2026-09-16T18:37:20.761235Z",
-     "iopub.status.idle": "2026-09-16T18:37:21.067905Z",
-     "shell.execute_reply": "2026-09-16T18:37:21.067071Z"
+     "iopub.execute_input": "2026-11-09T21:39:18.395870Z",
+     "iopub.status.busy": "2026-11-09T21:39:18.394742Z",
+     "iopub.status.idle": "2026-11-09T21:39:19.331618Z",
+     "shell.execute_reply": "2026-11-09T21:39:19.327539Z"
     },
     "papermill": {
-     "duration": 0.315451,
-     "end_time": "2026-09-16T18:37:21.069418",
+     "duration": 0.954668,
+     "end_time": "2026-11-09T21:39:19.336233",
      "exception": false,
-     "start_time": "2026-09-16T18:37:20.753967",
+     "start_time": "2026-11-09T21:39:18.381565",
      "status": "completed"
     },
     "tags": []
@@ -68,10 +68,10 @@
    "id": "6375a745",
    "metadata": {
     "papermill": {
-     "duration": 0.004018,
-     "end_time": "2026-09-16T18:37:21.077728",
+     "duration": 0.01681,
+     "end_time": "2026-11-09T21:39:19.368258",
      "exception": false,
-     "start_time": "2026-09-16T18:37:21.073710",
+     "start_time": "2026-11-09T21:39:19.351448",
      "status": "completed"
     },
     "tags": []
@@ -86,16 +86,16 @@
    "id": "01397a19",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:37:21.091360Z",
-     "iopub.status.busy": "2026-09-16T18:37:21.090919Z",
-     "iopub.status.idle": "2026-09-16T18:37:21.097339Z",
-     "shell.execute_reply": "2026-09-16T18:37:21.095709Z"
+     "iopub.execute_input": "2026-11-09T21:39:19.402055Z",
+     "iopub.status.busy": "2026-11-09T21:39:19.400682Z",
+     "iopub.status.idle": "2026-11-09T21:39:19.413201Z",
+     "shell.execute_reply": "2026-11-09T21:39:19.409798Z"
     },
     "papermill": {
-     "duration": 0.016915,
-     "end_time": "2026-09-16T18:37:21.099294",
+     "duration": 0.033326,
+     "end_time": "2026-11-09T21:39:19.416624",
      "exception": false,
-     "start_time": "2026-09-16T18:37:21.082379",
+     "start_time": "2026-11-09T21:39:19.383298",
      "status": "completed"
     },
     "tags": []
@@ -110,10 +110,10 @@
    "id": "2810d692",
    "metadata": {
     "papermill": {
-     "duration": 0.003664,
-     "end_time": "2026-09-16T18:37:21.107242",
+     "duration": 0.013552,
+     "end_time": "2026-11-09T21:39:19.442275",
      "exception": false,
-     "start_time": "2026-09-16T18:37:21.103578",
+     "start_time": "2026-11-09T21:39:19.428723",
      "status": "completed"
     },
     "tags": []
@@ -128,17 +128,17 @@
    "id": "d4f42a65",
    "metadata": {
     "execution": {
-     "iopub.execute_input": "2026-09-16T18:37:21.117982Z",
-     "iopub.status.busy": "2026-09-16T18:37:21.117647Z",
-     "iopub.status.idle": "2026-09-16T18:38:06.248530Z",
-     "shell.execute_reply": "2026-09-16T18:38:06.247203Z"
+     "iopub.execute_input": "2026-11-09T21:39:19.479756Z",
+     "iopub.status.busy": "2026-11-09T21:39:19.478468Z",
+     "iopub.status.idle": "2026-11-09T21:39:20.866354Z",
+     "shell.execute_reply": "2026-11-09T21:39:20.862119Z"
     },
     "papermill": {
-     "duration": 45.138361,
-     "end_time": "2026-09-16T18:38:06.249756",
-     "exception": false,
-     "start_time": "2026-09-16T18:37:21.111395",
-     "status": "completed"
+     "duration": 1.410439,
+     "end_time": "2026-11-09T21:39:20.870459",
+     "exception": true,
+     "start_time": "2026-11-09T21:39:19.460020",
+     "status": "failed"
     },
     "tags": []
    },
@@ -147,7 +147,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "2026-09-16 14:37:21,124 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60501...\n"
+      "2026-11-09 16:40:08,506 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60501...\n"
      ]
     }
    ],
@@ -161,11 +161,11 @@
    "id": "5604753a",
    "metadata": {
     "papermill": {
-     "duration": 0.003921,
-     "end_time": "2026-09-16T18:38:06.259292",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:06.255371",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -185,11 +185,11 @@
      "shell.execute_reply": "2026-09-16T18:38:06.278616Z"
     },
     "papermill": {
-     "duration": 0.017929,
-     "end_time": "2026-09-16T18:38:06.281505",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:06.263576",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -203,11 +203,11 @@
    "id": "fa1ba63d",
    "metadata": {
     "papermill": {
-     "duration": 0.006806,
-     "end_time": "2026-09-16T18:38:06.294927",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:06.288121",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -227,11 +227,11 @@
      "shell.execute_reply": "2026-09-16T18:38:34.222220Z"
     },
     "papermill": {
-     "duration": 27.925258,
-     "end_time": "2026-09-16T18:38:34.227099",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:06.301841",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -245,11 +245,11 @@
    "id": "77e01601",
    "metadata": {
     "papermill": {
-     "duration": 0.006461,
-     "end_time": "2026-09-16T18:38:34.242345",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.235884",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -262,11 +262,11 @@
    "id": "584e11ac",
    "metadata": {
     "papermill": {
-     "duration": 0.012472,
-     "end_time": "2026-09-16T18:38:34.264149",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.251677",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -290,11 +290,11 @@
      "shell.execute_reply": "2026-09-16T18:38:34.290581Z"
     },
     "papermill": {
-     "duration": 0.025185,
-     "end_time": "2026-09-16T18:38:34.296706",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.271521",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -311,11 +311,11 @@
    "id": "3dfa67c3",
    "metadata": {
     "papermill": {
-     "duration": 0.006806,
-     "end_time": "2026-09-16T18:38:34.309716",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.302910",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -337,11 +337,11 @@
      "shell.execute_reply": "2026-09-16T18:38:34.337440Z"
     },
     "papermill": {
-     "duration": 0.020556,
-     "end_time": "2026-09-16T18:38:34.341232",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.320676",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -358,11 +358,11 @@
    "id": "0c52ef31",
    "metadata": {
     "papermill": {
-     "duration": 0.004867,
-     "end_time": "2026-09-16T18:38:34.352477",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.347610",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -384,11 +384,11 @@
      "shell.execute_reply": "2026-09-16T18:38:35.711318Z"
     },
     "papermill": {
-     "duration": 1.357134,
-     "end_time": "2026-09-16T18:38:35.717370",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:34.360236",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -406,11 +406,11 @@
    "id": "90d686fd",
    "metadata": {
     "papermill": {
-     "duration": 0.009494,
-     "end_time": "2026-09-16T18:38:35.733201",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:35.723707",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -432,11 +432,11 @@
      "shell.execute_reply": "2026-09-16T18:38:36.217940Z"
     },
     "papermill": {
-     "duration": 0.483625,
-     "end_time": "2026-09-16T18:38:36.223394",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:35.739769",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -453,11 +453,11 @@
    "id": "2ada3fc8",
    "metadata": {
     "papermill": {
-     "duration": 0.009248,
-     "end_time": "2026-09-16T18:38:36.238414",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:36.229166",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -479,11 +479,11 @@
      "shell.execute_reply": "2026-09-16T18:38:36.266979Z"
     },
     "papermill": {
-     "duration": 0.02806,
-     "end_time": "2026-09-16T18:38:36.272911",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:36.244851",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -493,7 +493,7 @@
      "output_type": "stream",
      "text": [
       "Solid Stage 3, node ID 4186: \n",
-      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 6.675997053055426, 0.00206694238176626)\n"
+      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 6.675997053055514, 0.002066942381766268)\n"
      ]
     }
    ],
@@ -517,11 +517,11 @@
    "id": "e8f00176",
    "metadata": {
     "papermill": {
-     "duration": 0.007198,
-     "end_time": "2026-09-16T18:38:36.289023",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:36.281825",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -542,11 +542,11 @@
      "shell.execute_reply": "2026-09-16T18:38:37.197659Z"
     },
     "papermill": {
-     "duration": 0.906698,
-     "end_time": "2026-09-16T18:38:37.200437",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:36.293739",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -556,7 +556,7 @@
      "output_type": "stream",
      "text": [
       "Solid Stage 4, node index 4186: \n",
-      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 16.424762113798252, 0.0032123149383731036)\n"
+      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 16.424762113798373, 0.003212314938373355)\n"
      ]
     }
    ],
@@ -589,11 +589,11 @@
      "shell.execute_reply": "2026-09-16T18:38:37.528412Z"
     },
     "papermill": {
-     "duration": 0.326945,
-     "end_time": "2026-09-16T18:38:37.531790",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:37.204845",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -603,7 +603,7 @@
      "output_type": "stream",
      "text": [
       "Solid Stage 5, node index 4186: \n",
-      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 254.35987140434645, 0.06947488469160579)\n"
+      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 254.35987140434355, 0.06947488469160498)\n"
      ]
     }
    ],
@@ -629,11 +629,11 @@
    "id": "9b1ea7b3",
    "metadata": {
     "papermill": {
-     "duration": 0.004471,
-     "end_time": "2026-09-16T18:38:37.541540",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:37.537069",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -646,11 +646,11 @@
    "id": "b5bdfec1",
    "metadata": {
     "papermill": {
-     "duration": 0.007132,
-     "end_time": "2026-09-16T18:38:37.552587",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:37.545455",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -672,11 +672,11 @@
      "shell.execute_reply": "2026-09-16T18:38:37.568818Z"
     },
     "papermill": {
-     "duration": 0.015115,
-     "end_time": "2026-09-16T18:38:37.572084",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:37.556969",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -693,11 +693,11 @@
    "id": "783e7ccf",
    "metadata": {
     "papermill": {
-     "duration": 0.004403,
-     "end_time": "2026-09-16T18:38:37.581209",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:37.576806",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -719,11 +719,11 @@
      "shell.execute_reply": "2026-09-16T18:38:39.292890Z"
     },
     "papermill": {
-     "duration": 1.712098,
-     "end_time": "2026-09-16T18:38:39.296968",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:37.584870",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -740,11 +740,11 @@
    "id": "7d572b63",
    "metadata": {
     "papermill": {
-     "duration": 0.013561,
-     "end_time": "2026-09-16T18:38:39.322333",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.308772",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -764,11 +764,11 @@
      "shell.execute_reply": "2026-09-16T18:38:39.372029Z"
     },
     "papermill": {
-     "duration": 0.037399,
-     "end_time": "2026-09-16T18:38:39.377757",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.340358",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -782,11 +782,11 @@
    "id": "24ba5683",
    "metadata": {
     "papermill": {
-     "duration": 0.006149,
-     "end_time": "2026-09-16T18:38:39.393551",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.387402",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -806,11 +806,11 @@
      "shell.execute_reply": "2026-09-16T18:38:39.418838Z"
     },
     "papermill": {
-     "duration": 0.023816,
-     "end_time": "2026-09-16T18:38:39.423009",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.399193",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -837,11 +837,11 @@
      "shell.execute_reply": "2026-09-16T18:38:39.452778Z"
     },
     "papermill": {
-     "duration": 0.027524,
-     "end_time": "2026-09-16T18:38:39.457400",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.429876",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -879,11 +879,11 @@
    "id": "649242e3",
    "metadata": {
     "papermill": {
-     "duration": 0.005992,
-     "end_time": "2026-09-16T18:38:39.468905",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.462913",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -903,11 +903,11 @@
      "shell.execute_reply": "2026-09-16T18:38:41.057704Z"
     },
     "papermill": {
-     "duration": 1.584172,
-     "end_time": "2026-09-16T18:38:41.060251",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:39.476079",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -921,11 +921,11 @@
    "id": "10072526",
    "metadata": {
     "papermill": {
-     "duration": 0.007042,
-     "end_time": "2026-09-16T18:38:41.073101",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:41.066059",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -945,11 +945,11 @@
      "shell.execute_reply": "2026-09-16T18:38:45.637694Z"
     },
     "papermill": {
-     "duration": 4.565488,
-     "end_time": "2026-09-16T18:38:45.644638",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:41.079150",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -963,11 +963,11 @@
    "id": "97343023",
    "metadata": {
     "papermill": {
-     "duration": 0.015951,
-     "end_time": "2026-09-16T18:38:45.679124",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:45.663173",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -987,11 +987,11 @@
      "shell.execute_reply": "2026-09-16T18:39:57.325790Z"
     },
     "papermill": {
-     "duration": 71.633547,
-     "end_time": "2026-09-16T18:39:57.329340",
-     "exception": false,
-     "start_time": "2026-09-16T18:38:45.695793",
-     "status": "completed"
+     "duration": null,
+     "end_time": null,
+     "exception": null,
+     "start_time": null,
+     "status": "pending"
     },
     "tags": []
    },
@@ -1000,7 +1000,7 @@
      "name": "stderr",
      "output_type": "stream",
      "text": [
-      "2026-09-16 14:38:45,754 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60501...\n"
+      "2026-11-09 16:41:25,332 - Rocscience.RS3 - INFO - Attempting to start the application at C:\\Program Files\\Rocscience\\RS3\\RS3 and binding server to port 60501...\n"
      ]
     },
     {
@@ -1008,29 +1008,11 @@
      "output_type": "stream",
      "text": [
       "Solid Stage 3, node ID 4186: \n",
-      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 6.675997053055426, 0.00206694238176626)\n"
-     ]
-    },
-    {
-     "name": "stdout",
-     "output_type": "stream",
-     "text": [
+      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 6.675997053055514, 0.002066942381766268)\n",
       "Solid Stage 4, node index 4186: \n",
-      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 16.424762113798252, 0.0032123149383731036)\n"
-     ]
-    },
-    {
-     "name": "stdout",
-     "output_type": "stream",
-     "text": [
+      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 16.424762113798373, 0.003212314938373355)\n",
       "Solid Stage 5, node index 4186: \n",
-      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 254.35987140434645, 0.06947488469160579)\n"
-     ]
-    },
-    {
-     "name": "stdout",
-     "output_type": "stream",
-     "text": [
+      "(x, y, z, Sigma1 Effective, Total Displacement) = (17.07288177072756, 14.566208748458658, -0.5, 254.35987140434355, 0.06947488469160498)\n",
       "Solid Stage 3, element ID 20156 with attached node ids [7415, 2586, 2822, 2821] has 1 failure point(s):\n",
       "1. Coord=(10.777270646187649, 5.379069880695322, -9.257446873668833), Type=['Shear', 'Tension'], Yield Percentage=100.0\n"
      ]
@@ -1188,7 +1170,7 @@
  ],
  "metadata": {
   "kernelspec": {
-   "display_name": ".venv",
+   "display_name": "venv (3.13.0)",
    "language": "python",
    "name": "python3"
   },
@@ -1206,14 +1188,14 @@
   },
   "papermill": {
    "default_parameters": {},
-   "duration": 160.562093,
-   "end_time": "2026-09-16T18:39:59.985975",
+   "duration": 6.737066,
+   "end_time": "2026-11-09T21:39:21.354621",
    "environment_variables": {},
-   "exception": null,
-   "input_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Documentation\\docs\\example_code\\results\\solid_result_example.ipynb",
-   "output_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Documentation\\docs\\example_code\\results\\solid_result_example.ipynb",
+   "exception": true,
+   "input_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\results\\solid_result_example.ipynb",
+   "output_path": "C:\\Users\\GraceHu\\source\\repos\\RS3Scripting_Compute\\docs\\example_code\\results\\solid_result_example.ipynb",
    "parameters": {},
-   "start_time": "2026-09-16T18:37:19.423882",
+   "start_time": "2026-11-09T21:39:14.617555",
    "version": "2.6.0"
   }
  },

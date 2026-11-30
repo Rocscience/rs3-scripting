@@ -1,0 +1,7 @@
+rs3.entities.pile.Pile module
+=============================
+
+.. automodule:: rs3.entities.pile.Pile
+   :members:
+   :show-inheritance:
+   :undoc-members:

@@ -1,0 +1,14 @@
+rs3.entities.beam package
+=========================
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.beam.Beam
+
+
+.. automodule:: rs3.entities.beam
+   :members:
+   :show-inheritance:
+   :undoc-members:

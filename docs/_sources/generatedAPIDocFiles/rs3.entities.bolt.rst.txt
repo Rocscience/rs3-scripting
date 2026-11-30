@@ -1,0 +1,14 @@
+rs3.entities.bolt package
+=========================
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.bolt.Bolt
+
+
+.. automodule:: rs3.entities.bolt
+   :members:
+   :show-inheritance:
+   :undoc-members:

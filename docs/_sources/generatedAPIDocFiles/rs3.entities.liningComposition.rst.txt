@@ -1,0 +1,14 @@
+rs3.entities.liningComposition package
+======================================
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.liningComposition.LiningComposition
+
+
+.. automodule:: rs3.entities.liningComposition
+   :members:
+   :show-inheritance:
+   :undoc-members:

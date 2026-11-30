@@ -1,0 +1,7 @@
+rs3.entities.liningComposition.LiningComposition module
+=======================================================
+
+.. automodule:: rs3.entities.liningComposition.LiningComposition
+   :members:
+   :show-inheritance:
+   :undoc-members:

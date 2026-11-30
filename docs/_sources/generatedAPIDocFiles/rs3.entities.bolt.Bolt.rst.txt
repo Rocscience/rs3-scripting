@@ -1,0 +1,7 @@
+rs3.entities.bolt.Bolt module
+=============================
+
+.. automodule:: rs3.entities.bolt.Bolt
+   :members:
+   :show-inheritance:
+   :undoc-members:

@@ -359,8 +359,8 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section id="joint-result-script-example">
-<span id="joint-result-example"></span><h1>Joint Result Script Example<a class="headerlink" href="#joint-result-script-example" title="Link to this heading">#</a></h1>
+  <section id="joint-result-example">
+<span id="joint-result-script-example"></span><h1>Joint Result Script Example<a class="headerlink" href="#joint-result-example" title="Link to this heading">#</a></h1>
 <p>Download the <a class="reference external" href="https://github.com/Rocscience/rs3-scripting/tree/main/docs/example_code/example_models/RS3_Result_Scripting_Example">RS3_Result_Scripting_Example folder</a> for this example.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
@@ -389,7 +389,7 @@
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2026-09-16 14:32:53,669 - Rocscience.RS3 - INFO - Attempting to start the application at C:\Program Files\Rocscience\RS3\RS3 and binding server to port 60504...
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2026-11-09 16:34:39,729 - Rocscience.RS3 - INFO - Attempting to start the application at C:\Program Files\Rocscience\RS3\RS3 and binding server to port 60504...
 </pre></div>
 </div>
 </div>
@@ -454,9 +454,7 @@
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">joint_element_results_s4</span> <span class="o">=</span> <span class="n">joint_results_stage_4</span><span class="o">.</span><span class="n">getJointElementResults</span><span class="p">(</span>
-    <span class="n">region</span><span class="o">=</span><span class="n">joint_query_region</span><span class="p">,</span>
-<span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">joint_element_results_s4</span> <span class="o">=</span> <span class="n">joint_results_stage_4</span><span class="o">.</span><span class="n">getJointElementResults</span><span class="p">(</span><span class="n">region</span><span class="o">=</span><span class="n">joint_query_region</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Joint: element results in region for stage 4: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">joint_element_results_s4</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
@@ -492,9 +490,9 @@
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Nodal results for joint element ID 81231:
-  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.00013422658477780968, 8.194546454307246e-05)
-  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.00012989772319076435, 8.430580903496534e-05)
-  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.00010754890873588295, 8.155018914221459e-06)
+  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.0001342265847778203, 8.1945464543073e-05)
+  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.00012989772319077676, 8.430580903496794e-05)
+  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.00010754890873589524, 8.15501891422005e-06)
 </pre></div>
 </div>
 </div>
@@ -550,9 +548,9 @@
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Nodal results for joint element ID 81231:
-  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.0005128569233692565, 0.00025254620742293926)
-  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.00054804720028799, 0.00027645215759601084)
-  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.0004961965421817654, 0.00026306090198953934)
+  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.0005128569233692393, 0.00025254620742295314)
+  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.0005480472002880243, 0.0002764521575960299)
+  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.0004961965421818324, 0.00026306090198956883)
 </pre></div>
 </div>
 </div>
@@ -671,22 +669,20 @@
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2026-09-16 14:34:00,454 - Rocscience.RS3 - INFO - Attempting to start the application at C:\Program Files\Rocscience\RS3\RS3 and binding server to port 60504...
+<div class="output stderr highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>2026-11-09 16:35:47,004 - Rocscience.RS3 - INFO - Attempting to start the application at C:\Program Files\Rocscience\RS3\RS3 and binding server to port 60504...
 </pre></div>
 </div>
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Joint: total node results for stage 4: 458
 Joint: element results in region for stage 4: 50
 Nodal results for joint element ID 81231:
-  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.00013422658477780968, 8.194546454307246e-05)
-  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.00012989772319076435, 8.430580903496534e-05)
-  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.00010754890873588295, 8.155018914221459e-06)
-</pre></div>
-</div>
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Joint: total node results for stage 5: 458
+  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.0001342265847778203, 8.1945464543073e-05)
+  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.00012989772319077676, 8.430580903496794e-05)
+  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.00010754890873589524, 8.15501891422005e-06)
+Joint: total node results for stage 5: 458
 Nodal results for joint element ID 81231:
-  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.0005128569233692565, 0.00025254620742293926)
-  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.00054804720028799, 0.00027645215759601084)
-  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.0004961965421817654, 0.00026306090198953934)
+  Node Pair (4948, 14880): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 13.258816860594816, -3.552713678800501e-15, 0.0005128569233692393, 0.00025254620742295314)
+  Node Pair (4949, 14881): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (25.6535873692461, 15.0, -1.7763568394002505e-15, 0.0005480472002880243, 0.0002764521575960299)
+  Node Pair (4932, 14872): (x, y, z, Relative Shear Disp., Relative Normal Disp.) = (24.52229989882357, 14.12610331963225, -1.0618840689177063, 0.0004961965421818324, 0.00026306090198956883)
 </pre></div>
 </div>
 </div>

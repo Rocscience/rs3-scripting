@@ -1,0 +1,14 @@
+rs3.entities.pile package
+=========================
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.pile.Pile
+
+
+.. automodule:: rs3.entities.pile
+   :members:
+   :show-inheritance:
+   :undoc-members:

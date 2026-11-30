@@ -33,7 +33,7 @@ References can be *invalidated* whenever the corresponding object in the applica
 The current set of functionality exposed is limited. With this version of the library, you can:  
 - **Model Operations**: Open/save/close models, compute models
 - **Project Settings**: Define stages (names, number), set analysis type (stress, groundwater, dynamic), solver options, units configuration
-- **Selection & Queries**: Select volumes by name, point query, or bounding box (Cube, Cylinder, Sphere regions); filter results by entity
+- **Selection & Queries**: Select external volumes and support entities by name, point query, or bounding box (Cube, Cylinder, Sphere regions); filter results by entity
 - **External Volumes**: Assign materials to selected volumes, rename volumes, access volume properties
 - **Material Properties**: Define and modify constitutive models (Mohr-Coulomb, Hoek-Brown, Hardening Soil, Cam-Clay, etc.), hydraulic properties, initial conditions, stage factors, datum dependencies
 - **Support Elements**: Configure liners, bolts, beams, piles, joints, and composite lining systems with full property control and stage factors

@@ -1,0 +1,25 @@
+rs3.entities package
+====================
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.beam
+   rs3.entities.bolt
+   rs3.entities.joint
+   rs3.entities.liningComposition
+   rs3.entities.pile
+
+
+.. toctree::
+   :maxdepth: 2
+
+   rs3.entities.BaseEntity
+   rs3.entities.Entity
+
+
+.. automodule:: rs3.entities
+   :members:
+   :show-inheritance:
+   :undoc-members:

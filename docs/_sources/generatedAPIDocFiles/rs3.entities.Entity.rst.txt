@@ -1,0 +1,7 @@
+rs3.entities.Entity module
+==========================
+
+.. automodule:: rs3.entities.Entity
+   :members:
+   :show-inheritance:
+   :undoc-members:
